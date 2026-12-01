@@ -1,4 +1,4 @@
-"""Send email three ways, per config: 'none' (print it — testing and small offices that
+"""Send email three ways, per config: 'none' (print it, testing and small offices that
 prefer to copy/paste), 'smtp' (any mail server; a Gmail app password works), or 'gog'
 (the gog CLI, for offices already using it).
 
@@ -17,7 +17,7 @@ def send(cfg, to, subject, body, attachments=None, cc=None):
     mode = cfg.get("email", {}).get("mode", "none")
     if mode == "none":
         print("\n" + "=" * 60)
-        print(f"EMAIL (not sent — email.mode is 'none')")
+        print(f"EMAIL (not sent, email.mode is 'none')")
         print(f"To: {to}" + (f"  Cc: {cc}" if cc else ""))
         print(f"Subject: {subject}")
         print("-" * 60)
@@ -86,11 +86,11 @@ def _gog(cfg, to, subject, body, attachments, cc):
 
 def check_login(cfg):
     """Connect and log in without sending anything. Returns (ok, message) where the
-    message is written for an office owner, not a sysadmin — the point is that they find
+    message is written for an office owner, not a sysadmin, the point is that they find
     out mail is broken now, not the morning a real hire is waiting on a link."""
     mode = cfg.get("email", {}).get("mode", "none")
     if mode == "none":
-        return False, ("email.mode is 'none', so nothing is ever sent — the system prints "
+        return False, ("email.mode is 'none', so nothing is ever sent, the system prints "
                        "messages for you to copy and paste instead. Set it to 'smtp' in "
                        "config/office.json to send for real.")
     if mode == "gog":
@@ -121,7 +121,7 @@ def check_login(cfg):
                 "\n  The server accepted the connection but rejected the username or password.")
         return False, f"{host} refused the login for {s['username']}.{hint}"
     except (smtplib.SMTPConnectError, OSError) as e:
-        return False, (f"Couldn't reach {host}:{port} — {e}.\n  Check the host and port in "
+        return False, (f"Couldn't reach {host}:{port}, {e}.\n  Check the host and port in "
                        f"config/office.json (587 with STARTTLS is the usual pair), and that "
                        f"this machine can get out on that port.")
     except Exception as e:

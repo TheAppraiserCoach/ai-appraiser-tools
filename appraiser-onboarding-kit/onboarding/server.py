@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The onboarding server — one process, everything a hire touches.
+"""The onboarding server, one process, everything a hire touches.
 
 Routes (browser):
   /onboarding      the hub: checklist of steps, progress, welcome-link identity ingest
@@ -94,7 +94,7 @@ def progress_get(email):
 
 # ---------- agreement rendering ----------
 def agreement_html(hire_type_key, extra=None):
-    """The agreement body for a track, as HTML — owner notes (> blocks) and [CONFIRM]
+    """The agreement body for a track, as HTML, owner notes (> blocks) and [CONFIRM]
     markers stripped: those are author-facing and must never reach a signed document."""
     ht = cfgmod.hire_type(CFG, hire_type_key)
     path = os.path.join(ROOT, "content", "agreements", ht["agreement"])
@@ -147,7 +147,7 @@ def file_certificate(d):
         body = (f"{d.get('first_name','')} {d.get('last_name','')} completed all onboarding "
                 f"training modules with passing scores. Certificate attached and filed.")
         mailer.send(CFG, emp or CFG["people"]["owner"]["email"],
-                    f"Training complete — {CFG['office']['name']}", body, attachments=[out],
+                    f"Training complete, {CFG['office']['name']}", body, attachments=[out],
                     cc=CFG["people"]["owner"]["email"] if emp else None)
         log(f"certificate filed for {d.get('first_name')} {d.get('last_name')} -> {dest}")
         return True
@@ -196,7 +196,7 @@ def file_signed_agreement(d, ip):
         out = render.html_to_pdf(html, os.path.join(work, "Signed_Agreement.pdf"))
         dest = STORE.put(d, out)
         STORE.upsert(d, agreement="Signed")
-        mailer.notify_owner(CFG, f"Agreement signed — {d.get('first_name')} {d.get('last_name')}",
+        mailer.notify_owner(CFG, f"Agreement signed, {d.get('first_name')} {d.get('last_name')}",
                             f"The executed agreement is attached and filed.", attachments=[out])
         log(f"agreement filed for {d.get('first_name')} {d.get('last_name')} -> {dest}")
         return True
@@ -232,10 +232,10 @@ def file_paperwork(d):
         STORE.upsert(d, tax_forms=", ".join(made))
         bk = CFG["people"].get("bookkeeper", {}).get("email", "")
         body = (f"{d.get('first_name','')} {d.get('last_name','')} submitted signed paperwork "
-                f"({', '.join(made)}) — attached, and filed in their record's _paperwork folder. "
+                f"({', '.join(made)}), attached, and filed in their record's _paperwork folder. "
                 f"These attachments contain sensitive information; handle accordingly.")
         mailer.send(CFG, CFG["people"]["owner"]["email"],
-                    f"Paperwork submitted — {d.get('first_name')} {d.get('last_name')}",
+                    f"Paperwork submitted, {d.get('first_name')} {d.get('last_name')}",
                     body, attachments=paths, cc=bk or None)
         log(f"paperwork filed for {d.get('first_name')} {d.get('last_name')}: {', '.join(made)}")
         return True
@@ -252,9 +252,9 @@ def maybe_complete(d):
             and bool(row.get("tax_forms")))
     STORE.upsert(d, complete="YES" if done else "")
     if done:
-        mailer.notify_owner(CFG, f"Onboarding COMPLETE — {d.get('first_name')} {d.get('last_name')}",
+        mailer.notify_owner(CFG, f"Onboarding COMPLETE, {d.get('first_name')} {d.get('last_name')}",
                             "Training, agreement, and paperwork are all in. Cleared to start"
-                            + (" — remember the in-person ID check on their first shift (I-9)."
+                            + (", remember the in-person ID check on their first shift (I-9)."
                                if cfgmod.hire_type(CFG, d.get("hire_type", "")).get(
                                    "requires_inperson_id_check") else "."))
     return done

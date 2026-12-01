@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{office_name}} — Your Onboarding</title>
+<title>{{office_name}}, Your Onboarding</title>
 <style>
   :root{--ink:#20242b;--muted:#68707c;--line:#dfe3e9;--bg:#f5f6f8;--card:#fff;
         --brand:{{brand_color}};--brand2:{{brand_color_dark}};--good:#2e7d32;}
@@ -98,7 +98,7 @@ function render(){
     ${all
       ? `<div class="allset" style="margin-top:1rem;"><h3>🎉 You're all set!</h3>
            <p>Every onboarding step is complete. Nice work!${ht.id_check
-             ? ' One last thing: bring your <strong>physical photo ID</strong> to your next shift for the in-person I-9 check — it\'s required by federal law.' : ''}</p></div>`
+             ? ' One last thing: bring your <strong>physical photo ID</strong> to your next shift for the in-person I-9 check, it\'s required by federal law.' : ''}</p></div>`
       : `<a class="cta" href="${next.url}">Continue: ${esc(next.title)} →</a>`}
   </div>
   <p class="muted" style="text-align:center;">Questions? Reply to your welcome email or contact {{owner_name}}.</p>`;

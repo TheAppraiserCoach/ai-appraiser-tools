@@ -7,7 +7,7 @@ it up for their office, or help running it for a new hire. Read this first, then
 ## What this is
 
 A self-contained onboarding system for a small appraisal office. Python 3 standard library
-only — no packages, no build step, no database. Records are files on the owner's machine.
+only, no packages, no build step, no database. Records are files on the owner's machine.
 
 ## The one rule about office-specific values
 
@@ -15,7 +15,7 @@ only — no packages, no build step, no database. Records are files on the owner
 training module lists, payroll and invoicing wording, storage, email, legal state.
 
 If you are about to edit a `.py` or `.html` file to change an office name, a person's
-email, a pay schedule, or which forms someone gets — stop. That value belongs in the
+email, a pay schedule, or which forms someone gets, stop. That value belongs in the
 config, and if it isn't reachable from there, that is a bug worth fixing properly rather
 than hardcoding around.
 
@@ -23,7 +23,7 @@ Content a hire reads is markdown in `content/` and is meant to be edited freely.
 
 ## Helping with setup
 
-Work through SETUP.md with them, in order. Do not skip ahead — a half-configured system
+Work through SETUP.md with them, in order. Do not skip ahead, a half-configured system
 that reaches a real hire is worse than one that isn't running yet.
 
 Three places to slow down and ask rather than assume:
@@ -51,15 +51,15 @@ python3 -m onboarding.send_welcome \
 
 `--type` takes plain words: `employee`, `contractor`, `foreign`. Leave it off and, if more
 than one track is on, the command asks. In a script or a cron job it refuses instead of
-guessing — never guess someone's tax classification.
+guessing, never guess someone's tax classification.
 
 Other commands:
 
-- `python3 -m onboarding.config` — validate the configuration, see what's on
-- `python3 -m onboarding.test_email` — prove mail works before a hire waits on it
-- `python3 -m onboarding.compile` — rebuild the courses from content (the server does this
+- `python3 -m onboarding.config`, validate the configuration, see what's on
+- `python3 -m onboarding.test_email`, prove mail works before a hire waits on it
+- `python3 -m onboarding.compile`, rebuild the courses from content (the server does this
   itself at startup)
-- `python3 -m onboarding.server` — run it
+- `python3 -m onboarding.server`, run it
 
 ## Things this codebase deliberately does, so don't "simplify" them away
 
@@ -79,9 +79,9 @@ Other commands:
 ## Data that must never end up in git
 
 `config/office.json`, `records/`, any PDF, the compiled `web/content*.json` (it contains
-the office's name, email, and phone), `progress.json`, and logs. All are gitignored — check
+the office's name, email, and phone), `progress.json`, and logs. All are gitignored, check
 `git status` before committing anything and keep it that way.
 
 A hire's folder contains their signed agreement and their tax forms. W-4s and W-9s carry
 Social Security numbers. Treat that folder accordingly, and never paste its contents into a
-chat window — including yours.
+chat window, including yours.

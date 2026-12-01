@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{office_name}} — Onboarding Training</title>
+<title>{{office_name}}, Onboarding Training</title>
 <style>
   :root{--ink:#20242b;--muted:#68707c;--line:#dfe3e9;--bg:#f5f6f8;--card:#fff;
         --brand:{{brand_color}};--brand2:{{brand_color_dark}};--good:#2e7d32;--warn:#b03030;}
@@ -43,7 +43,7 @@
 </style>
 </head>
 <body>
-<header><span class="mark">{{emoji}}</span><h1>{{office_name}} — Onboarding Training</h1></header>
+<header><span class="mark">{{emoji}}</span><h1>{{office_name}}, Onboarding Training</h1></header>
 <main id="app"></main>
 
 <script>
@@ -114,7 +114,7 @@ async function boot(){
     DATA=await (await fetch('/content.json'+(ht?'?ht='+encodeURIComponent(ht):''))).json();
   }catch(e){
     app().innerHTML=`<div class="card"><h2>Couldn't load the training</h2>
-      <p>Your connection hiccupped while loading. Check your signal and try again — nothing is lost.</p>
+      <p>Your connection hiccupped while loading. Check your signal and try again, nothing is lost.</p>
       <div class="navrow"><span class="sp"></span><button class="btn" onclick="boot()">Try again</button></div></div>`;
     return;
   }
@@ -127,7 +127,7 @@ function renderStart(){
   app().innerHTML=`<div class="card">
     <h2>Welcome {{emoji}}</h2>
     <p>This training gets you ready for your first day at {{office_name}}. Short modules,
-    each ending in a quiz. Take your time — you can stop and come back on any device.</p>
+    each ending in a quiz. Take your time, you can stop and come back on any device.</p>
     <label class="fld">First name</label><input type="text" id="fn">
     <label class="fld">Last name</label><input type="text" id="ln">
     <label class="fld">Email</label><input type="text" id="em" placeholder="you@email.com">
@@ -139,7 +139,7 @@ function renderStart(){
 async function startHire(){
   const fn=g('fn').value.trim(), ln=g('ln').value.trim(), em=g('em').value.trim();
   if(!fn||!ln){alert("Please enter your first and last name.");return;}
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){alert("Please enter a valid email — it goes on your training record.");return;}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){alert("Please enter a valid email, it goes on your training record.");return;}
   HIRE=saveHire({first_name:fn,last_name:ln,email:em,start_date:g('sd').value.trim()});
   await syncProgress();   // this email may have history from another device
   renderMenu();
@@ -152,7 +152,7 @@ function renderMenu(){
     const d=p[m.id];
     return `<div class="mod ${d?'done':''}">
       <div class="n">${d?'✓':i+1}</div>
-      <div class="t"><b>${m.title.replace(/ — .*$/,'')}</b>
+      <div class="t"><b>${m.title.replace(/, .*$/,'')}</b>
         <small>${m.lessons.length} short lessons · ${m.quiz.length}-question quiz${d?` · passed ${d.score}/${d.total}`:''}</small></div>
       ${d?'':`<button class="btn" onclick="openModule(${i})">${doneN===i?'Continue':'Open'}</button>`}
     </div>`;
@@ -176,7 +176,7 @@ function openModule(i){ MOD=DATA.modules[i]; LI=0; renderLesson(); }
 function renderLesson(){
   const total=MOD.lessons.length, l=MOD.lessons[LI];
   app().innerHTML=`<div class="card">
-    <p class="muted">${MOD.title.replace(/ — .*$/,'')} · lesson ${LI+1} of ${total}</p>
+    <p class="muted">${MOD.title.replace(/, .*$/,'')} · lesson ${LI+1} of ${total}</p>
     <h2>${l.title}</h2>
     ${l.html}
     <div class="navrow">
@@ -194,7 +194,7 @@ function renderQuiz(){
     qq.options.map((o,oi)=>`<label class="opt"><input type="radio" name="q${qi}" value="${oi}">${o}</label>`).join('')
   }</div>`).join('');
   app().innerHTML=`<div class="card">
-    <h2>${MOD.title.replace(/ — .*$/,'')} — Quiz</h2>
+    <h2>${MOD.title.replace(/, .*$/,'')}, Quiz</h2>
     <p class="muted">Answer all ${MOD.quiz.length}. You must get <strong>${passNeed(MOD)} correct</strong> to pass.</p>
     ${qs}
     <div class="navrow"><button class="btn ghost" onclick="renderLesson()">← Back to lessons</button>
@@ -213,13 +213,13 @@ function gradeQuiz(){
     }
   });
   if(answered<MOD.quiz.length){alert("Please answer every question.");return;}
-  // lock the graded attempt — answers are revealed now
+  // lock the graded attempt, answers are revealed now
   document.querySelectorAll('.q input[type=radio]').forEach(r=>r.disabled=true);
   document.querySelectorAll('.navrow .btn').forEach(b=>b.disabled=true);
   const passed=score>=passNeed(MOD);
   const box=document.createElement('div'); box.className='card result';
   box.innerHTML=`<div class="big ${passed?'pass':'fail'}">${score} / ${MOD.quiz.length}</div>
-    <p class="${passed?'pass':'fail'}" style="text-align:center;"><strong>${passed?'Passed! ✓':'Not quite — review and retake.'}</strong></p>
+    <p class="${passed?'pass':'fail'}" style="text-align:center;"><strong>${passed?'Passed! ✓':'Not quite, review and retake.'}</strong></p>
     <div class="navrow"><span class="sp"></span>
     ${passed?`<button class="btn" onclick="passModule(${score})">Continue →</button>`
              :`<button class="btn sec" onclick="renderLesson()">Review lessons</button>
@@ -236,7 +236,7 @@ function passModule(score){
 function renderAttestation(){
   const name=`${HIRE.first_name} ${HIRE.last_name}`;
   app().innerHTML=`<div class="card">
-    <h2>One last step — your attestation</h2>
+    <h2>One last step, your attestation</h2>
     <p>Before we record your training as complete, confirm the statement below. It becomes
     part of your permanent training record.</p>
     <div class="banner">
@@ -258,7 +258,7 @@ async function finish(){
   if(!ok){
     if(btn){btn.disabled=false;btn.textContent='Submit & finish →';}
     const err=document.createElement('p'); err.className='fail';
-    err.textContent="That didn't go through — probably a connection blip. Please tap Submit again.";
+    err.textContent="That didn't go through, probably a connection blip. Please tap Submit again.";
     app().querySelector('.card').appendChild(err);
     return;
   }

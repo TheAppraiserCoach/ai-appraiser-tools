@@ -1,6 +1,6 @@
-# Independent Contractor Agreement — Appraisal Services
+# Independent Contractor Agreement, Appraisal Services
 
-> **OWNER'S NOTE — READ BEFORE FIRST USE (this note never appears in the signed document):**
+> **OWNER'S NOTE, READ BEFORE FIRST USE (this note never appears in the signed document):**
 > This template was written for a small US residential appraisal office engaging an
 > independent contractor. It is **not legal advice**, no attorney has reviewed it, and no
 > one connected with this kit is your lawyer. You are choosing the legal terms your office
@@ -15,7 +15,7 @@
 > for others, whether they can profit or lose money on the engagement. If you set someone's
 > schedule, tell them how to do the work, and they only work for you, you very likely have
 > an **employee**, and using this agreement instead of the employment one is the expensive
-> kind of mistake — back taxes, penalties, and unpaid overtime. Some states (California and
+> kind of mistake, back taxes, penalties, and unpaid overtime. Some states (California and
 > others) apply a stricter test than the IRS does. When it is close, ask your accountant
 > or attorney before you send this, not after.
 >
@@ -24,7 +24,7 @@
 >
 > This same agreement is used by the **Foreign Contractor** track. For a contractor who is
 > not a US person and performs the work outside the US, the tax form is a **W-8BEN**, not a
-> W-9 — Section 4 covers both. Cross-border engagements have their own rules; get advice
+> W-9, Section 4 covers both. Cross-border engagements have their own rules; get advice
 > before you rely on this for one.
 
 This Independent Contractor Agreement ("Agreement") is between **{{office_name}}** ("the
@@ -35,7 +35,7 @@ Firm"), of {{city_state}}, and **{{full_name}}** ("you"), effective **{{start_da
 You are an **independent contractor**. You are not an employee, partner, agent, or joint
 venturer of the Firm, and this Agreement does not create an employment relationship.
 
-That distinction is not a formality — it decides how you are paid and taxed:
+That distinction is not a formality, it decides how you are paid and taxed:
 
 - The Firm does **not** withhold income tax, Social Security, or Medicare from your pay,
   and does not pay the employer share of those taxes for you.
@@ -54,8 +54,8 @@ requires and when it is due; **how** you get it done is yours.
 - You supply your own equipment, software, vehicle, phone, and tools, unless the Firm
   agrees in writing to provide something specific.
 - You may work for other clients, including other appraisal firms, subject to Section 9.
-- The Firm may direct the **result** — a complete, USPAP-compliant assignment delivered on
-  time — but does not direct your day-to-day methods.
+- The Firm may direct the **result**, a complete, USPAP-compliant assignment delivered on
+  time, but does not direct your day-to-day methods.
 
 You may not subcontract an assignment to anyone else without the Firm's written consent.
 
@@ -67,7 +67,7 @@ any assignment** without explanation and without affecting future offers.
 
 Before accepting an assignment, confirm you are competent to perform it and that you have
 no conflict of interest in it. If you accept an assignment and then cannot complete it,
-tell {{owner_name}} immediately — a silent late file is worse than a declined one.
+tell {{owner_name}} immediately, a silent late file is worse than a declined one.
 
 ## 4. Fees, invoicing, and taxes
 
@@ -81,8 +81,8 @@ Nothing in this Agreement guarantees any amount of work or income.
 - **Tax form.** Before your first payment you must provide a completed **W-9** (or a
   **W-8BEN** if you are not a US person). The Firm cannot pay you without it. If the Firm
   pays you $600 or more in a calendar year, you will receive a **1099-NEC**.
-- **Expenses.** Your business expenses — vehicle, mileage, phone, software, insurance,
-  license fees, continuing education — are **yours**, not the Firm's, unless the Firm
+- **Expenses.** Your business expenses, vehicle, mileage, phone, software, insurance,
+  license fees, continuing education, are **yours**, not the Firm's, unless the Firm
   agrees in writing in advance to reimburse a specific cost. **[CONFIRM]**
 - **Fees are not contingent.** No fee under this Agreement is or may be made contingent on
   a value reached, on a loan closing, or on any other outcome favorable to any party.
@@ -135,8 +135,8 @@ The Firm has to know, and it has to hear it from you first.
 
 Federal law and USPAP protect your independence, and the Firm expects you to use it.
 
-If anyone — a client, an AMC, a lender, a loan officer, a real estate agent, a borrower, a
-homeowner, or anyone at the Firm — pressures you to reach a particular value, to change a
+If anyone, a client, an AMC, a lender, a loan officer, a real estate agent, a borrower, a
+homeowner, or anyone at the Firm, pressures you to reach a particular value, to change a
 conclusion you believe is correct, or to omit something you believe belongs in the report,
 you will:
 
@@ -173,8 +173,8 @@ and support them.
 
 **Workfiles.** USPAP makes the appraiser who signs the report responsible for the workfile.
 You will prepare and maintain a workfile for each assignment that meets USPAP's Record
-Keeping Rule — at least five years after preparation, or two years after final disposition
-of any judicial proceeding in which you testified, whichever is longer — and you will give
+Keeping Rule, at least five years after preparation, or two years after final disposition
+of any judicial proceeding in which you testified, whichever is longer, and you will give
 the Firm a complete copy, in the format the Firm directs, so the Firm can meet its own
 retention obligation. Neither of you may delete a workfile inside that window. **[CONFIRM]**
 
@@ -199,7 +199,7 @@ You are frequently in other people's homes, sometimes with a homeowner present a
 sometimes alone. Identify yourself, respect the property, photograph only what the
 assignment requires, and leave if you feel unsafe.
 
-Harassment and discrimination have no place in this work — toward homeowners, agents,
+Harassment and discrimination have no place in this work, toward homeowners, agents,
 clients, or anyone at the Firm. If you experience or witness it on a Firm assignment,
 report it to {{owner_name}}.
 

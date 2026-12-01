@@ -2,22 +2,22 @@
 
 > **OWNER'S NOTE (never shown to the hire):** This is the 1099 version of the "Getting
 > Paid" module. It replaces the W-2 timesheet module for contractor tracks. The invoicing
-> details come from `payroll.contractor` in your config — set them, or it falls back to
+> details come from `payroll.contractor` in your config, set them, or it falls back to
 > your employee payroll settings, which will read wrong to a contractor.
 
 You are an independent contractor, not an employee, and that changes how money works. No
 one is going to hand you a paycheck with the math already done. You invoice, you get paid
 per assignment, and you handle your own taxes. This module is how that works here.
 
-## 1. You invoice — nobody clocks you in
+## 1. You invoice, nobody clocks you in
 
 There is no timesheet and no time clock. You are paid a **fee per assignment**, agreed
 before you start it, not an hourly wage for hours worked. If an assignment takes you twice
 as long as you expected, the fee is still the fee. If you get faster, the fee is still the
 fee, and the efficiency is yours to keep. That is the deal on both ends.
 
-Confirm the fee **before** you accept an assignment. If the scope changes midway — a
-property turns out to be three units instead of one, the client adds a retrospective date —
+Confirm the fee **before** you accept an assignment. If the scope changes midway, a
+property turns out to be three units instead of one, the client adds a retrospective date , 
 stop and get the revised fee in writing before you do the extra work. Renegotiating after
 delivery almost never goes well.
 
@@ -41,7 +41,7 @@ Keep a copy of every invoice you send. That is your business record, not the Fir
 ## 3. When you get paid
 
 Payment runs {{invoice_cadence}}. Payment on a correct invoice arrives
-**{{invoice_pay_lag}}**. "Correct" is doing a lot of work in that sentence — a missing
+**{{invoice_pay_lag}}**. "Correct" is doing a lot of work in that sentence, a missing
 file number or a fee that doesn't match what was agreed sends the invoice back and you
 start the clock over.
 
@@ -62,7 +62,7 @@ This is the part that surprises people in their first contractor year.
 - **Set money aside from every payment.** Many contractors hold back roughly a quarter to a
   third of each fee in a separate account. What is right for you depends on your situation.
 - **You must have a W-9 on file before your first payment** (a W-8BEN if you are not a US
-  person). No form, no payment — the Firm is not allowed to skip it.
+  person). No form, no payment, the Firm is not allowed to skip it.
 - If the Firm pays you **$600 or more** in a calendar year, you get a **1099-NEC** in
   January reporting the total. It is on you to reconcile it against your own records.
 
@@ -72,12 +72,12 @@ cheapest professional advice you will ever buy.
 ## 5. Your expenses are yours
 
 Mileage, your vehicle, your phone, your software, your MLS and data subscriptions, your
-license and continuing education, your errors and omissions insurance — those are your
+license and continuing education, your errors and omissions insurance, those are your
 business expenses, and they come out of your fees. The Firm does not reimburse them unless
 it agreed in writing, in advance, to reimburse a specific cost.
 
 The upside: as a business, legitimate expenses reduce what you are taxed on. **Track them
-all year, every year.** Mileage especially — it is usually a contractor's single largest
+all year, every year.** Mileage especially, it is usually a contractor's single largest
 deduction and the easiest one to lose by not writing it down. Log the date, the purpose,
 and the miles at the time, not from memory in April.
 
@@ -85,7 +85,7 @@ and the miles at the time, not from memory in April.
 
 Independence in how you work is not independence from the standards. USPAP applies to
 every assignment. The signature on the report is yours, the license on the line is yours,
-and the workfile obligation is yours — and the Firm still needs its copy of the workfile so
+and the workfile obligation is yours, and the Firm still needs its copy of the workfile so
 it can meet its own retention requirement.
 
 Being paid per assignment also never means being paid for an outcome. **No fee here is
@@ -107,18 +107,18 @@ conversation you report to {{owner_name}} the same day.
 - A) Federal income tax only
 - B) Social Security and Medicare only
 - C) The same withholding as an employee
-- D) ✅ Nothing — you are responsible for your own income and self-employment taxes
+- D) ✅ Nothing, you are responsible for your own income and self-employment taxes
 
 **Q3. What has to be on file before the Firm can pay you the first time?**
 - A) A signed timesheet
 - B) A W-4
 - C) ✅ A completed W-9 (or a W-8BEN if you are not a US person)
-- D) Nothing — payment comes first, paperwork later
+- D) Nothing, payment comes first, paperwork later
 
 **Q4. You drive 60 miles to inspect a property and pay a $12 county records fee. Who covers that?**
 - A) The Firm reimburses all field expenses automatically
 - B) The client is billed for it separately
-- C) ✅ You do — they are your business expenses unless the Firm agreed in advance in writing to cover a specific cost
+- C) ✅ You do, they are your business expenses unless the Firm agreed in advance in writing to cover a specific cost
 - D) It comes out of the next assignment's fee
 
 **Q5. An assignment turns out to be far bigger than what the fee was based on. What do you do?**

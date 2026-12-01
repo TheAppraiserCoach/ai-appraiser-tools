@@ -4,8 +4,8 @@
     python3 -m onboarding.send_welcome \
         --first Jane --last Doe --email jane@example.com --start 2026-08-17 --pay "$22/hour"
 
-That is the whole owner-facing workflow. Everything the hire needs — training, the
-agreement, the tax forms — hangs off the link this sends. The link carries their identity
+That is the whole owner-facing workflow. Everything the hire needs, training, the
+agreement, the tax forms, hangs off the link this sends. The link carries their identity
 in the query string, so there is no account to create and nothing for them to retype, and
 the server keys progress by email so switching from phone to laptop resumes instead of
 restarting.
@@ -24,7 +24,7 @@ from . import config as cfgmod, mailer, storage as storemod
 TEMPLATE = os.path.join(cfgmod.ROOT, "content", "emails", "welcome.md")
 
 
-# What an owner actually types. Nobody should have to remember "contractor_1099" — this
+# What an owner actually types. Nobody should have to remember "contractor_1099", this
 # maps the words a person says out loud onto the config keys. Exact config keys still win.
 ALIASES = {
     "employee": "w2_employee", "w2": "w2_employee", "w-2": "w2_employee",
@@ -78,7 +78,7 @@ def ask_hire_type(cfg):
     print("\nIs this person an employee or a contractor?\n")
     for i, key in enumerate(enabled, 1):
         ht = cfg["hire_types"][key]
-        kind = "1099 — no withholding" if cfgmod.is_contractor(ht) else "W-2 — taxes withheld"
+        kind = "1099, no withholding" if cfgmod.is_contractor(ht) else "W-2, taxes withheld"
         print(f"  {i}. {ht.get('label', key)}  ({kind}; {', '.join(ht.get('tax_forms', [])) or 'no forms'})")
     print()
     for _ in range(3):
@@ -97,7 +97,7 @@ def ask_hire_type(cfg):
 
 
 def onboarding_link(cfg, hire):
-    """The hub URL with identity attached — see ingestParams() in web/hub.html."""
+    """The hub URL with identity attached, see ingestParams() in web/hub.html."""
     base = (cfg.get("server", {}).get("public_url") or "").rstrip("/")
     q = urllib.parse.urlencode({"fn": hire["first_name"], "ln": hire["last_name"],
                                 "em": hire["email"], "sd": hire["start_date"],
@@ -121,12 +121,12 @@ def compose(cfg, hire):
 
     # Pay is optional: some offices put it in the offer letter and don't want it restated
     # here. When it's absent the paragraph disappears cleanly. When it's present the
-    # wording has to match the track — telling a 1099 contractor "how to submit your
+    # wording has to match the track, telling a 1099 contractor "how to submit your
     # hours" contradicts the agreement they're about to sign.
     if not hire.get("pay"):
         pay_line = ""
     elif contractor:
-        pay_line = (f"Your fee is {hire['pay']}. Module {len(modules)} covers invoicing — "
+        pay_line = (f"Your fee is {hire['pay']}. Module {len(modules)} covers invoicing, "
                     f"how to send it, when it's due, and when payment goes out.\n\n")
     else:
         pay_line = (f"Your pay is {hire['pay']}, {subs['pay_cadence']}. "
@@ -241,7 +241,7 @@ def main(argv=None):
         return 1
 
     if a.dry_run:
-        print(f"[dry run — nothing sent, nothing filed]\n")
+        print(f"[dry run, nothing sent, nothing filed]\n")
         print(f"To: {hire['email']}\nSubject: {subject}\n{'-' * 60}\n{body}")
         return 0
 
@@ -253,20 +253,20 @@ def main(argv=None):
     sent = mailer.send(cfg, hire["email"], subject, body,
                        cc=cfg.get("people", {}).get("owner", {}).get("email"))
 
-    print(f"\n{hire['first_name']} {hire['last_name']} ({ht['label']}) — "
+    print(f"\n{hire['first_name']} {hire['last_name']} ({ht['label']}), "
           f"start {hire['start_date']}" + (f", {hire['pay']}" if hire["pay"] else ""))
     print(f"  filed to   : {store.describe()}")
     print(f"  their link : {onboarding_link(cfg, hire)}")
     if sent:
         mode = cfg.get("email", {}).get("mode", "none")
         if mode == "none":
-            print("  email      : NOT SENT — email.mode is 'none'. The message is printed "
+            print("  email      : NOT SENT, email.mode is 'none'. The message is printed "
                   "above; copy/paste it, or set email.mode in config/office.json.")
         else:
             print(f"  email      : sent to {hire['email']} via {mode}")
     else:
         print("  email      : FAILED TO SEND. The hire is on file and the link above is "
-              "live — send it by hand, then fix email in config/office.json.")
+              "live, send it by hand, then fix email in config/office.json.")
         return 2
     return 0
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{office_name}} — Your Agreement</title>
+<title>{{office_name}}, Your Agreement</title>
 <style>
   :root{--ink:#20242b;--muted:#68707c;--line:#dfe3e9;--bg:#f5f6f8;--card:#fff;
         --brand:{{brand_color}};--brand2:{{brand_color_dark}};--good:#2e7d32;--warn:#b03030;}
@@ -35,7 +35,7 @@
 </style>
 </head>
 <body>
-<header><span class="mark">{{emoji}}</span><h1>{{office_name}} — Your Agreement</h1></header>
+<header><span class="mark">{{emoji}}</span><h1>{{office_name}}, Your Agreement</h1></header>
 <main id="app"></main>
 
 <script>
@@ -75,7 +75,7 @@ async function boot(){
       <div class="big">✅</div>
       <h2 style="text-align:center;">You already signed this</h2>
       <p style="text-align:center;">${h.first_name?esc(h.first_name)+', y':'Y'}our agreement is
-      already signed and filed — no need to do it again.</p>
+      already signed and filed, no need to do it again.</p>
       <div class="navrow"><span class="sp"></span>
         <a class="btn" style="text-decoration:none;" href="/onboarding">Back to my checklist →</a></div>
       <p class="hint" style="margin-top:.8rem;text-align:center;">Signed under the wrong name or need to redo it?
@@ -92,7 +92,7 @@ async function loadAndStart(){
     BODY=await r.text();
   }catch(e){
     app().innerHTML=`<div class="card"><h2>Couldn't load the agreement</h2>
-      <p>Your connection hiccupped while loading. Check your signal and try again — nothing is lost.</p>
+      <p>Your connection hiccupped while loading. Check your signal and try again, nothing is lost.</p>
       <div class="navrow"><span class="sp"></span><button class="btn" onclick="loadAndStart()">Try again</button></div></div>`;
     return;
   }
@@ -137,9 +137,9 @@ function startSign(){
   const sd=g('sd').value.trim(), addr=g('addr').value.trim();
   const age=document.querySelector('input[name=age]:checked');
   if(!fn||!ln){alert("Please enter your first and last name.");return;}
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){alert("Please enter a valid email — it goes on your record.");return;}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){alert("Please enter a valid email, it goes on your record.");return;}
   if(!sd){alert("Please enter your start date.");return;}
-  if(!addr){alert("Please enter your home address — it appears on the agreement.");return;}
+  if(!addr){alert("Please enter your home address, it appears on the agreement.");return;}
   if(!age){alert("Please tell us whether you are 18 or older.");return;}
   const isMinor=age.value==='minor';
   let pn='',prel='';
@@ -157,7 +157,7 @@ function renderDoc(){
   SCROLLED=false;
   app().innerHTML=`<div class="card">
     <h2>Read your agreement</h2>
-    <p class="hint">Scroll to the end to unlock signing. Read it — this is a real agreement.</p>
+    <p class="hint">Scroll to the end to unlock signing. Read it, this is a real agreement.</p>
     <div class="doc" id="doc">${BODY}</div>
     <div id="signArea">
       <label class="fld">Type your full legal name as your signature</label>
@@ -220,7 +220,7 @@ async function submitSign(){
     let err=g('signErr');
     if(!err){err=document.createElement('p');err.id='signErr';err.className='err';
       g('signArea').appendChild(err);}
-    err.textContent="That didn't go through — probably a connection blip. Your signature was NOT filed yet. Please tap Sign & submit again.";
+    err.textContent="That didn't go through, probably a connection blip. Your signature was NOT filed yet. Please tap Sign & submit again.";
     return;
   }
   localStorage.setItem('kit_agreement_done','1');

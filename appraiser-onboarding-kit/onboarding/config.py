@@ -1,7 +1,7 @@
 """Load and validate the office configuration.
 
 Everything office-specific lives in config/office.json. Nothing else in this codebase
-should contain your office name, your people, or your folder IDs — if you find yourself
+should contain your office name, your people, or your folder IDs, if you find yourself
 editing a .py or .html file to change a name, that's a bug in this kit, not in your setup.
 """
 import json, os, re, sys
@@ -36,7 +36,7 @@ def load(path=None):
         raw = json.load(open(path))
     except json.JSONDecodeError as e:
         raise ConfigError(
-            f"config/office.json isn't valid JSON — {e.msg} on line {e.lineno}.\n"
+            f"config/office.json isn't valid JSON, {e.msg} on line {e.lineno}.\n"
             f"Usually this is a missing comma, or a trailing comma after the last item.")
     cfg = _strip_comments(raw)
     validate(cfg)
@@ -85,7 +85,7 @@ def validate(cfg):
             module_lists[f"hire_types.{key}.training_modules"] = override
     for where, mods in module_lists.items():
         if not mods:
-            problems.append(f"  - {where} is empty — a hire would get no training at all.")
+            problems.append(f"  - {where} is empty, a hire would get no training at all.")
         for m in mods:
             p = os.path.join(ROOT, "content", "training", m)
             if not os.path.exists(p):
@@ -197,7 +197,7 @@ def substitutions(cfg):
         "time_method": cfg.get("payroll", {}).get("submit_method", ""),
         "pay_lag": cfg.get("payroll", {}).get("pay_lag", ""),
         # invoicing (contractor track). Falls back to the payroll values so an office that
-        # never fills in payroll.contractor still gets a document without holes in it —
+        # never fills in payroll.contractor still gets a document without holes in it.
         # but the fallback text was written for employees, so it will read wrong to a
         # contractor. `python3 -m onboarding.config` says so out loud.
         **_contractor_pay(cfg),
@@ -211,7 +211,7 @@ _PLACEHOLDER = re.compile(r"\{\{\s*([a-z_]+)\s*\}\}")
 
 def fill(text, cfg, extra=None):
     """Replace {{placeholders}} with config values. Unknown ones are left visible on
-    purpose — a literal {{foo}} in an output document is a loud, findable bug, whereas
+    purpose, a literal {{foo}} in an output document is a loud, findable bug, whereas
     silently blanking it would ship a contract with a hole in it."""
     subs = substitutions(cfg)
     if extra:
@@ -220,7 +220,7 @@ def fill(text, cfg, extra=None):
 
 
 def unresolved(text):
-    """Any {{placeholder}} left in a finished document — callers should refuse to send."""
+    """Any {{placeholder}} left in a finished document, callers should refuse to send."""
     return sorted(set(_PLACEHOLDER.findall(text)))
 
 
@@ -230,10 +230,10 @@ if __name__ == "__main__":
         cfg = load()
     except ConfigError as e:
         print(f"\n{e}\n"); sys.exit(1)
-    print(f"Config OK — {cfg['office']['name']}")
+    print(f"Config OK, {cfg['office']['name']}")
     for key, ht in enabled_hire_types(cfg).items():
         kind = "1099" if is_contractor(ht) else "W-2"
-        print(f"  hire type  : {key} ({kind}) — {', '.join(ht.get('tax_forms', [])) or 'no forms'}"
+        print(f"  hire type  : {key} ({kind}), {', '.join(ht.get('tax_forms', [])) or 'no forms'}"
               f", {len(training_modules(cfg, key))} modules")
     if not enabled_hire_types(cfg):
         print("  hire types : none")
@@ -245,6 +245,6 @@ if __name__ == "__main__":
               "        hours'). Fill in payroll.contractor in config/office.json with how you\n"
               "        actually want invoices sent.")
     if not cfg.get("legal", {}).get("reviewed_by_attorney"):
-        print("\n  NOTE: legal.reviewed_by_attorney is false — the agreement templates are "
+        print("\n  NOTE: legal.reviewed_by_attorney is false, the agreement templates are "
               "starting points,\n        not legal advice. Have your attorney read yours "
               "before a real person signs it.")

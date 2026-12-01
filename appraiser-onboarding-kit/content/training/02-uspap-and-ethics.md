@@ -1,12 +1,12 @@
 # USPAP and Professional Ethics
 
-USPAP — the **Uniform Standards of Professional Appraisal Practice** — is the rulebook for
+USPAP, the **Uniform Standards of Professional Appraisal Practice**, is the rulebook for
 appraisal work in the United States. It is not optional, it is not a guideline, and it is
 not something you comply with only when a client asks. It is enforced by your state board,
 and violating it can cost you your license.
 
 This module covers the parts you will run into constantly. It is not a substitute for the
-USPAP course you take for licensing, and USPAP is periodically updated — the version in
+USPAP course you take for licensing, and USPAP is periodically updated, the version in
 effect at the time of the assignment is the one that governs.
 
 ## 1. What USPAP actually is
@@ -25,8 +25,8 @@ The Ethics Rule has four parts, and you should know all four by name.
 **Conduct.** You must perform assignments with impartiality, objectivity, and independence,
 and without accommodating personal interests. You must not act in a misleading or fraudulent
 way, or knowingly communicate a misleading report. You must not use or rely on unsupported
-conclusions about protected characteristics — race, color, religion, national origin, sex,
-gender identity, sexual orientation, familial status, age, disability — or presume anything
+conclusions about protected characteristics, race, color, religion, national origin, sex,
+gender identity, sexual orientation, familial status, age, disability, or presume anything
 about a neighborhood based on them.
 
 **Management.** You must disclose any prior services on the property, any interest you have
@@ -44,12 +44,12 @@ Section 5 below.
 ## 3. The Competency Rule
 
 Before accepting an assignment, you must have the knowledge and experience to complete it
-competently — or you must take steps to get there.
+competently, or you must take steps to get there.
 
 If you're not competent for an assignment, you have three obligations:
 
 1. **Disclose** your lack of knowledge or experience *before* accepting.
-2. **Take the steps necessary** to become competent — study, or associate with someone who
+2. **Take the steps necessary** to become competent, study, or associate with someone who
    has the expertise.
 3. **Describe** in the report the lack of knowledge or experience and the steps you took.
 
@@ -65,7 +65,7 @@ perform a scope of work that is acceptable, and disclose the scope of work in th
 
 The scope is driven by the assignment, not by the fee and not by the deadline. If the fee
 or timeline doesn't allow the work an assignment actually requires, the answer is to
-decline the assignment or renegotiate it — never to quietly do less work and report it as
+decline the assignment or renegotiate it, never to quietly do less work and report it as
 though you did more.
 
 ## 5. The Record Keeping Rule and workfiles
@@ -76,7 +76,7 @@ use and users, the data you relied on, your analyses, and a copy of the report y
 delivered.
 
 **Retention:** at least **five years** after preparation, or at least **two years** after
-final disposition of any judicial proceeding in which you gave testimony — whichever is
+final disposition of any judicial proceeding in which you gave testimony, whichever is
 longer.
 
 At this office, workfiles are stored where {{owner_name}} directs, not on your personal
@@ -85,7 +85,7 @@ could be pulled and examined years from now, because some of them will be.
 
 ## 6. What "credible" means
 
-Credible means **worthy of belief** — and it's judged against the intended use of the
+Credible means **worthy of belief**, and it's judged against the intended use of the
 appraisal, not against your confidence in it. A conclusion is credible when the data and
 the analysis actually support it and a reader can follow the path.
 
@@ -104,21 +104,21 @@ concluded?* If the answer is no, the file isn't done.
 - D) A higher fee for a complex property that requires more work
 
 **Q2. You're offered an assignment on a property type you've never appraised. What does the Competency Rule require?**
-- A) Decline it — you can't legally accept it
+- A) Decline it, you can't legally accept it
 - B) Accept it and do your best, then note any uncertainty
 - C) ✅ Disclose the lack of experience before accepting, take steps to become competent, and describe those steps in the report
 - D) Accept it and have someone else sign the report
 
 **Q3. How long must a workfile be retained?**
 - A) Two years from preparation, always
-- B) ✅ At least 5 years after preparation, or at least 2 years after final disposition of any judicial proceeding in which you testified — whichever is longer
+- B) ✅ At least 5 years after preparation, or at least 2 years after final disposition of any judicial proceeding in which you testified, whichever is longer
 - C) Until the loan closes
 - D) Seven years, matching IRS record requirements
 
 **Q4. The fee and deadline on an assignment don't allow for the work it really requires. What's the correct response?**
 - A) Do a lighter scope of work and report it normally
 - B) Do the reduced work and note the fee was low
-- C) ✅ Decline or renegotiate the assignment — scope is driven by the assignment, never by the fee or the deadline
+- C) ✅ Decline or renegotiate the assignment, scope is driven by the assignment, never by the fee or the deadline
 - D) Complete it and flag it to the state board
 
 **Q5. Which is a violation of the Conduct section of the Ethics Rule?**

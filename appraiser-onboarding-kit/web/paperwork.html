@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{office_name}} — Paperwork</title>
+<title>{{office_name}}, Paperwork</title>
 <style>
   :root{--ink:#20242b;--muted:#68707c;--line:#dfe3e9;--bg:#f5f6f8;--card:#fff;
         --brand:{{brand_color}};--brand2:{{brand_color_dark}};--good:#2e7d32;--warn:#b03030;}
@@ -35,16 +35,16 @@
 </style>
 </head>
 <body>
-<header><span class="mark">{{emoji}}</span><h1>{{office_name}} — Paperwork</h1></header>
+<header><span class="mark">{{emoji}}</span><h1>{{office_name}}, Paperwork</h1></header>
 <main id="app"></main>
 
 <script>
 const HIRE_TYPES={{hire_types_json}};
 const MAXBYTES=22*1024*1024;
-// Official sources only — bundled tax forms go stale; these don't.
+// Official sources only, bundled tax forms go stale; these don't.
 const FORM_INFO={
   "W-4":{url:"https://www.irs.gov/pub/irs-pdf/fw4.pdf",desc:"federal tax withholding (IRS)"},
-  "I-9":{url:"https://www.uscis.gov/i-9",desc:"work authorization — fill & sign Section 1 (USCIS)"},
+  "I-9":{url:"https://www.uscis.gov/i-9",desc:"work authorization, fill & sign Section 1 (USCIS)"},
   "W-9":{url:"https://www.irs.gov/pub/irs-pdf/fw9.pdf",desc:"taxpayer ID for contractors (IRS)"},
   "W-8BEN":{url:"https://www.irs.gov/pub/irs-pdf/fw8ben.pdf",desc:"foreign status certification (IRS)"}
 };
@@ -89,13 +89,13 @@ function renderStart(){
     first payday. It takes about 10 minutes:</p>
     <ol>
       <li><strong>Download</strong> each form below (they open the official government sites).</li>
-      <li><strong>Fill it out and sign it</strong> — print &amp; sign, or fill on your device.</li>
+      <li><strong>Fill it out and sign it</strong>, print &amp; sign, or fill on your device.</li>
       <li><strong>Scan or photograph</strong> each signed form and upload it here.</li>
     </ol>
     <h3>1 · Download &amp; sign</h3>
     <div class="dl">${dls}</div>
     ${f.id_check?`<p class="hint">For the <strong>I-9</strong>: fill and sign Section 1. You'll bring your
-      <strong>physical ID to your next shift</strong> so it can be verified in person — that part is
+      <strong>physical ID to your next shift</strong> so it can be verified in person, that part is
       required by federal law.</p>`:''}
     <h3>2 · Tell us who you are</h3>
     <div class="row2">
@@ -156,7 +156,7 @@ async function submit(){
     setTimeout(()=>{location.href='/onboarding';},1800);
   }catch(e){
     g('subBtn').disabled=false;
-    g('msg').textContent="Upload didn't go through. Please try again — nothing was lost.";
+    g('msg').textContent="Upload didn't go through. Please try again, nothing was lost.";
   }
 }
 
@@ -169,7 +169,7 @@ async function submit(){
       <div class="big">✅</div>
       <h2 style="text-align:center;">Paperwork already in</h2>
       <p style="text-align:center;">${h.first_name?esc(h.first_name)+', y':'Y'}our paperwork is already
-      filed — nothing more to upload.</p>
+      filed, nothing more to upload.</p>
       <div class="navrow"><span class="sp"></span>
         <a class="btn" style="text-decoration:none;" href="/onboarding">Back to my checklist →</a></div>
       <p class="hint" style="margin-top:.8rem;text-align:center;">Need to submit a corrected form?

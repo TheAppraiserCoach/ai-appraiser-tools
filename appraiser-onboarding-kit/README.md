@@ -1,5 +1,3 @@
-> 👉 **Just want the overview?** [Open the Onboarding Kit page](https://theappraisercoach.github.io/ai-appraiser-tools/appraiser-onboarding-kit/). **Heads up:** this tool is a small program that runs on your own computer. To get the files, go to the [main repo page](https://github.com/TheAppraiserCoach/ai-appraiser-tools), click the green **<> Code** button, then **Download ZIP**. [← Back to all tools](https://theappraisercoach.github.io/ai-appraiser-tools/)
-
 # Appraiser Office Onboarding Kit
 
 Onboard a new person into an appraisal office with one command.
@@ -15,21 +13,21 @@ python3 -m onboarding.send_welcome \
     --start 2026-08-17 --pay "$22/hour" --type employee
 ```
 
-Leave off `--type` and it asks. Say `employee` or `contractor` — you never have to
+Leave off `--type` and it asks. Say `employee` or `contractor`, you never have to
 remember a config key.
 
 ## What the new hire gets
 
 One link, personal to them. No account to create, nothing to retype. They can start on
-their phone in the driveway and finish on a laptop that night — progress is keyed to their
+their phone in the driveway and finish on a laptop that night, progress is keyed to their
 email address, so switching devices resumes instead of restarting.
 
-1. **Training** — six short modules, each ending in a quiz they have to pass:
+1. **Training**, six short modules, each ending in a quiz they have to pass:
    welcome and role, USPAP and ethics, confidentiality and data, independence and pressure,
    how work moves through the office, and getting paid. They earn a completion certificate.
-2. **Their agreement** — read and e-signed in the browser, with a timestamp and IP on the
+2. **Their agreement**, read and e-signed in the browser, with a timestamp and IP on the
    executed copy.
-3. **Tax paperwork** — the right forms for their track, uploaded signed.
+3. **Tax paperwork**, the right forms for their track, uploaded signed.
 
 ## Two tracks, because two kinds of hire
 
@@ -45,7 +43,7 @@ submit hours and never work off the clock contradicts the agreement they just si
 reads as evidence they were really an employee.
 
 **Classification is your call and your risk.** Signing a paper that says "independent
-contractor" does not make someone a contractor — the IRS and your state look at who
+contractor" does not make someone a contractor, the IRS and your state look at who
 controls the work. The owner's note at the top of the contractor agreement covers this. If
 it's close, ask your accountant before you send it.
 
@@ -61,7 +59,7 @@ Your hires' tax forms and signed agreements never go near git.
 
 ## Getting started
 
-See **[SETUP.md](SETUP.md)** — about twenty minutes, most of it deciding what your office
+See **[SETUP.md](SETUP.md)**, about twenty minutes, most of it deciding what your office
 actually does. If you use Claude Code, point it at this repo and it will walk the setup
 with you; see [CLAUDE.md](CLAUDE.md).
 
@@ -75,6 +73,6 @@ The agreement templates were written for a small US residential appraisal office
 your lawyer. Sections marked `[CONFIRM]` are the state-sensitive ones. Have your attorney
 read whichever agreement you use before a real person signs it.
 
-The training content is about professional standards — USPAP, independence, fair housing,
+The training content is about professional standards, USPAP, independence, fair housing,
 confidentiality. It does not replace state-required trainee supervision, and module 5 is
 written to be replaced with your office's actual workflow.

@@ -20,7 +20,7 @@ your time.
 
 {{time_method}}
 
-Include a legible copy of your logged time — a screenshot from a time-tracking app or a
+Include a legible copy of your logged time, a screenshot from a time-tracking app or a
 clear photo of a handwritten log both work. If we can't read it, we can't pay it.
 
 **Put your total hours in decimal format**, not hours and minutes. Minutes divided by 60:
@@ -32,7 +32,7 @@ is **43.5 hours**, and 40 hours and 15 minutes is **40.25 hours**.
 This matters legally, not just administratively.
 
 - **Record everything you work.** Drive time between assignments, time spent on research
-  at home, a call you took after hours — if you worked it, it goes on the sheet.
+  at home, a call you took after hours, if you worked it, it goes on the sheet.
 - **Never work "off the clock."** Not to look efficient, not to finish something, not
   because you think the hours look high. If you worked it, report it, and the Firm will
   pay it. Working unrecorded hours is a problem for both of us.
@@ -43,7 +43,7 @@ This matters legally, not just administratively.
 
 ## 4. Expenses
 
-Job-related expenses — mileage, county records fees, MLS access, parking — are submitted
+Job-related expenses, mileage, county records fees, MLS access, parking, are submitted
 with your time, with receipts where you have them. Ask {{owner_name}} what this office
 reimburses before you assume something is covered.
 
@@ -53,7 +53,7 @@ If you don't hear back within a couple of hours of submitting, follow up at
 {{owner_phone}}. Emails get lost, and we'd rather hear from you twice than have you go
 unpaid.
 
-If a check is wrong — hours missing, the rate looks off, an expense wasn't included — say
+If a check is wrong, hours missing, the rate looks off, an expense wasn't included, say
 so right away. Payroll mistakes are easy to fix in the current cycle and annoying to
 untangle three cycles later.
 
@@ -64,19 +64,19 @@ untangle three cycles later.
 **Q1. When do you have to submit your time to be paid on schedule?**
 - A) Whenever you get around to it during the pay period
 - B) The Monday after payday
-- C) ✅ By {{time_deadline}} — late time may have to wait until the next payday
+- C) ✅ By {{time_deadline}}, late time may have to wait until the next payday
 - D) At the end of each month
 
 **Q2. Your total for the period is 43 hours and 30 minutes. How do you report it?**
 - A) 43:30
 - B) 43 hours 30 minutes
-- C) ✅ 43.5 hours — total hours in decimal format
+- C) ✅ 43.5 hours, total hours in decimal format
 - D) 43.3 hours
 
 **Q3. You finish a report at home on a Saturday, off the clock, because you don't want the week's hours to look high. Is that OK?**
 - A) Yes, it shows initiative
 - B) Yes, as long as it's under an hour
-- C) ✅ No — never work off the clock; if you worked it, record it and the Firm pays it
+- C) ✅ No, never work off the clock; if you worked it, record it and the Firm pays it
 - D) Only if you note it informally
 
 **Q4. You're not sure whether drive time between two assignments counts as work time. What do you do?**
@@ -88,5 +88,5 @@ untangle three cycles later.
 **Q5. Your paycheck is missing several hours you know you submitted. What's the right move?**
 - A) Wait and see if it corrects itself next cycle
 - B) Add the missing hours to your next timesheet
-- C) ✅ Say something right away — payroll mistakes are easy to fix in the current cycle
+- C) ✅ Say something right away, payroll mistakes are easy to fix in the current cycle
 - D) Assume the hours were rejected for a reason

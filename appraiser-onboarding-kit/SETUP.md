@@ -1,4 +1,4 @@
-# Setup — about twenty minutes
+# Setup, about twenty minutes
 
 Most of this is deciding what your office actually does. The software part is short.
 
@@ -20,8 +20,8 @@ in any text editor. Every value in it is explained in a `_comment` next to it.
 Fill in, at minimum:
 
 - `office.name`, `office.short_name`, `office.city_state`, `office.state`
-- `office.role_title` — the job title on the agreement, e.g. "Appraisal Trainee"
-- `people.owner.name`, `.email`, `.phone`, `.title` — where completed paperwork goes
+- `office.role_title`, the job title on the agreement, e.g. "Appraisal Trainee"
+- `people.owner.name`, `.email`, `.phone`, `.title`, where completed paperwork goes
 - `legal.governing_state`
 
 Then check your work:
@@ -40,23 +40,23 @@ real hire.
 
 In `hire_types`, turn on the tracks you use and turn off the rest:
 
-- `w2_employee` — employees. W-4 and I-9, employment agreement, timesheet training.
-- `contractor_1099` — independent contractors. W-9, contractor agreement, invoicing
+- `w2_employee`, employees. W-4 and I-9, employment agreement, timesheet training.
+- `contractor_1099`, independent contractors. W-9, contractor agreement, invoicing
   training.
-- `contractor_foreign` — contractors outside the US. W-8BEN. Off by default.
+- `contractor_foreign`, contractors outside the US. W-8BEN. Off by default.
 
 If you turn on only one, you never have to say which track a hire is on. If you turn on
-more than one, you say `--type employee` or `--type contractor` when you start someone —
+more than one, you say `--type employee` or `--type contractor` when you start someone , 
 or leave it off and the system asks.
 
-**If you use contractors, fill in `payroll.contractor`** — how you want invoices sent, the
+**If you use contractors, fill in `payroll.contractor`**, how you want invoices sent, the
 deadline, and when payment goes out. Leave it blank and contractors get shown your employee
 timesheet wording, which contradicts the agreement they just signed. `python3 -m
 onboarding.config` warns you about this.
 
 > **Classification.** A signature on a contractor agreement does not make someone a
 > contractor. If you set their schedule, tell them how to do the work, and they work only
-> for you, the IRS and your state will likely call them an employee — and the bill for
+> for you, the IRS and your state will likely call them an employee, and the bill for
 > getting it wrong is back taxes, penalties, and unpaid overtime. Ask your accountant when
 > it is close.
 
@@ -68,20 +68,20 @@ Everything a hire reads is markdown in `content/`. Edit it like a document.
 
 **Do this one first:** `content/training/05-office-workflow.md` describes how work moves
 through the office, step by step. It ships with a detailed example workflow. Replace it
-with yours — that is the module that makes this training about *your* office instead of
+with yours, that is the module that makes this training about *your* office instead of
 appraisal in general.
 
 Also worth your time:
 
 - `content/agreements/employment-agreement.md` and
-  `content/agreements/independent-contractor-agreement.md` — read the owner's note at the
+  `content/agreements/independent-contractor-agreement.md`, read the owner's note at the
   top of each, then read the sections marked `[CONFIRM]`. Those are the state-sensitive
   ones. **Have your attorney read whichever one you use.** When they have, set
   `legal.reviewed_by_attorney` to true in your config.
-- `content/training/06-getting-paid.md` (and the `-contractor` version) — the pay and
+- `content/training/06-getting-paid.md` (and the `-contractor` version), the pay and
   invoicing mechanics come from your config, but read them once against how your office
   really works.
-- `content/emails/welcome.md` — the email a new hire gets.
+- `content/emails/welcome.md`, the email a new hire gets.
 
 Owner's notes are lines starting with `>`. They are stripped before anything reaches a
 hire, so you can leave yourself instructions in the file safely. So are the `[CONFIRM]`
@@ -93,7 +93,7 @@ Quiz answers are marked with a ✅ in the option. Any module you edit, re-check 
 
 ## 4. Wire up email
 
-Until you do this, `email.mode` is `"none"` — the system prints each message for you to
+Until you do this, `email.mode` is `"none"`, the system prints each message for you to
 copy and paste. That works, and for a one-person office it may be all you want.
 
 To send for real, set in `config/office.json`:
@@ -122,7 +122,7 @@ Put that line in your `~/.zshrc` or `~/.bashrc` so it survives a reboot.
 
 **Gmail / Google Workspace:** your normal password will not work. Turn on 2-Step
 Verification, then Google Account → Security → 2-Step Verification → App passwords, and
-generate one for "Mail." It looks like `abcd efgh ijkl mnop` — paste it with the spaces
+generate one for "Mail." It looks like `abcd efgh ijkl mnop`, paste it with the spaces
 removed.
 
 **Other providers:** host and port come from your provider's "SMTP settings" page. Port 587
@@ -146,7 +146,7 @@ subfolder per hire, plus a `tracker.csv`. Nothing leaves your machine and there 
 to set up.
 
 `records/` and every PDF are gitignored. Signed agreements, W-4s, and W-9s hold Social
-Security numbers — keep that folder on an encrypted disk and in your normal business
+Security numbers, keep that folder on an encrypted disk and in your normal business
 backup, and don't put it in a shared cloud folder without thinking about who else can see
 it.
 
@@ -163,7 +163,7 @@ python3 -m onboarding.server
 
 Leave that running. It serves the hub, the course, the agreement, and the paperwork page on
 `http://localhost:8620`, and it recompiles the training from your content every time it
-starts — so edit content, restart, refresh.
+starts, so edit content, restart, refresh.
 
 In another terminal, start a fake hire and walk it yourself before a real person sees it:
 
@@ -175,7 +175,7 @@ python3 -m onboarding.send_welcome \
 
 Open the link it prints. Take the quizzes, sign the agreement, upload anything as the tax
 forms. Then look in `records/` and see what you'd actually have on file. Do it again with
-`--type contractor` if you use contractors — it is a different agreement and a different
+`--type contractor` if you use contractors, it is a different agreement and a different
 pay module, and you should read both.
 
 Delete the test folder out of `records/` when you're done.
@@ -205,9 +205,9 @@ set `public_url` once.
 
 ## When something breaks
 
-- `python3 -m onboarding.config` — is the configuration sane?
-- `python3 -m onboarding.test_email` — can this machine actually send mail?
-- `server.log` — every request and every filing, with timestamps.
+- `python3 -m onboarding.config`, is the configuration sane?
+- `python3 -m onboarding.test_email`, can this machine actually send mail?
+- `server.log`, every request and every filing, with timestamps.
 - A hire's progress is keyed to the email address you started them with. If they typed a
   different one, they'll look like a new person. Start them again with the address they
   actually use.

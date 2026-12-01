@@ -1,7 +1,7 @@
 """Turn HTML into a PDF for the permanent record.
 
 Finds a Chrome/Chromium on the machine instead of assuming a path. If there isn't one,
-falls back to saving the styled HTML itself — a signed record you can open in any browser
+falls back to saving the styled HTML itself, a signed record you can open in any browser
 beats a crash. (The tracker notes which format was produced.)
 """
 import os, re, shutil, subprocess, tempfile
@@ -41,7 +41,7 @@ def html_to_pdf(html_str, out_pdf, retries=3):
                 capture_output=True, timeout=60)
             if r.returncode == 0 and os.path.exists(out_pdf) and os.path.getsize(out_pdf) > 500:
                 return out_pdf
-        open(fallback, "w").write(html_str)   # chrome flaked repeatedly — keep the record anyway
+        open(fallback, "w").write(html_str)   # chrome flaked repeatedly, keep the record anyway
         return fallback
     finally:
         os.unlink(src)

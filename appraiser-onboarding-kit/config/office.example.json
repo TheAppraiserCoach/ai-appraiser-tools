@@ -1,5 +1,5 @@
 {
-  "_README": "Copy this file to office.json and fill it in. office.json is gitignored — it holds YOUR office's real names, emails, and folder IDs, and must never be committed or shared. Everything the system says to a new hire comes from this file.",
+  "_README": "Copy this file to office.json and fill it in. office.json is gitignored, it holds YOUR office's real names, emails, and folder IDs, and must never be committed or shared. Everything the system says to a new hire comes from this file.",
   "office": {
     "name": "Example Appraisal Group",
     "short_name": "Example Appraisal",
@@ -32,7 +32,7 @@
     }
   },
   "hire_types": {
-    "_comment": "Which onboarding tracks this office uses. Each hire is assigned one track when you start them; the track decides which agreement, which tax forms, and which training modules they get. Turn off what you don't use. If only one is on, you never have to say which — the system uses it.",
+    "_comment": "Which onboarding tracks this office uses. Each hire is assigned one track when you start them; the track decides which agreement, which tax forms, and which training modules they get. Turn off what you don't use. If only one is on, you never have to say which, the system uses it.",
     "w2_employee": {
       "enabled": true,
       "label": "W-2 Employee",
@@ -61,7 +61,7 @@
         "W-9"
       ],
       "requires_inperson_id_check": false,
-      "_comment": "Most fee appraisers and field inspectors. NO I-9, NO W-4 — a contractor is not an employee. Misclassifying an employee as a contractor is a real legal exposure; if you control their hours and how they work, they are probably an employee.",
+      "_comment": "Most fee appraisers and field inspectors. NO I-9, NO W-4, a contractor is not an employee. Misclassifying an employee as a contractor is a real legal exposure; if you control their hours and how they work, they are probably an employee.",
       "training_modules": [
         "01-welcome-and-role.md",
         "02-uspap-and-ethics.md",
@@ -71,7 +71,7 @@
         "06-getting-paid-contractor.md"
       ],
       "contractor": true,
-      "_comment_training": "Contractors get the invoicing module (06-getting-paid-contractor.md) instead of the employee timesheet one. Telling a 1099 contractor to submit hours and never work off the clock contradicts the agreement they just signed — and reads as evidence they were really an employee."
+      "_comment_training": "Contractors get the invoicing module (06-getting-paid-contractor.md) instead of the employee timesheet one. Telling a 1099 contractor to submit hours and never work off the clock contradicts the agreement they just signed, and reads as evidence they were really an employee."
     },
     "contractor_foreign": {
       "enabled": false,
@@ -91,7 +91,7 @@
         "06-getting-paid-contractor.md"
       ],
       "contractor": true,
-      "_comment_training": "Contractors get the invoicing module (06-getting-paid-contractor.md) instead of the employee timesheet one. Telling a 1099 contractor to submit hours and never work off the clock contradicts the agreement they just signed — and reads as evidence they were really an employee."
+      "_comment_training": "Contractors get the invoicing module (06-getting-paid-contractor.md) instead of the employee timesheet one. Telling a 1099 contractor to submit hours and never work off the clock contradicts the agreement they just signed, and reads as evidence they were really an employee."
     }
   },
   "training": {
@@ -107,7 +107,7 @@
     "require_perfect_score": true
   },
   "payroll": {
-    "_comment": "Used by training module 06 (Getting Paid). Describe YOUR pay process in plain language — the hire is quizzed on it, so it has to be accurate.",
+    "_comment": "Used by training module 06 (Getting Paid). Describe YOUR pay process in plain language, the hire is quizzed on it, so it has to be accurate.",
     "cadence": "every other Friday",
     "deadline": "3:00 PM on payday Friday",
     "submit_method": "Email your hours to the office at owner@example-appraisal.com.",
@@ -148,7 +148,7 @@
     }
   },
   "server": {
-    "_comment": "public_url is what gets put in the hire's welcome email. With a Cloudflare quick tunnel it changes each run — the send-welcome step reads it live, so you don't have to edit this every time.",
+    "_comment": "public_url is what gets put in the hire's welcome email. With a Cloudflare quick tunnel it changes each run, the send-welcome step reads it live, so you don't have to edit this every time.",
     "port": 8620,
     "public_url": "http://localhost:8620"
   },

@@ -1,10 +1,10 @@
 """Where completed onboarding records go.
 
 Two backends, same interface:
-  local  — a folder per hire on this machine + a CSV tracker. No Google account, no API
+  local - a folder per hire on this machine + a CSV tracker. No Google account, no API
            keys, nothing to authorize. This is the default and it is enough for an office
            that hires a few people a year.
-  google — a folder per hire in Google Drive + a tracker Sheet, via the `gog` CLI.
+  google, a folder per hire in Google Drive + a tracker Sheet, via the `gog` CLI.
 
 Records contain SSNs and bank details. Whichever backend you use, the destination must be
 somewhere only the people who handle payroll can reach.

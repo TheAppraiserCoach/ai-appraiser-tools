@@ -53,11 +53,11 @@ def main(argv=None):
         return 1
 
     stamp = datetime.datetime.now().strftime("%Y-%m-%d %I:%M %p")
-    subject = f"Onboarding kit test — {cfg['office']['name']}"
+    subject = f"Onboarding kit test, {cfg['office']['name']}"
     body = (f"This is a test from your onboarding system, sent {stamp}.\n\n"
             f"If you're reading it, email delivery works and new hires will get their "
             f"welcome links.\n\n"
-            f"Nothing else happened — no hire was created and nothing was filed.\n")
+            f"Nothing else happened, no hire was created and nothing was filed.\n")
 
     if not mailer.send(cfg, to, subject, body):
         print("\n  ✗ Login worked but the send failed. The error above is from the mail "
@@ -65,7 +65,7 @@ def main(argv=None):
         return 2
 
     print(f"  ✓ Test message sent to {to}.\n")
-    print("Check that inbox — and the spam folder. If it isn't there in a few minutes, the "
+    print("Check that inbox, and the spam folder. If it isn't there in a few minutes, the "
           "server\naccepted it but something downstream dropped it, which is worth sorting "
           "out before\na real hire is waiting on a link.\n")
     return 0

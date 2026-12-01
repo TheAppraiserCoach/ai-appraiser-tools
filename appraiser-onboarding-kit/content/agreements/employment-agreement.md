@@ -1,13 +1,13 @@
-# Employment Agreement — {{role_title}}
+# Employment Agreement, {{role_title}}
 
-> **OWNER'S NOTE — READ BEFORE FIRST USE (this note never appears in the signed document):**
+> **OWNER'S NOTE, READ BEFORE FIRST USE (this note never appears in the signed document):**
 > This template was written for a small US residential appraisal office. It is **not legal
 > advice**, no attorney has reviewed it, and no one connected with this kit is your lawyer.
 > Employment law varies by state and changes over time. You are choosing the legal terms
 > your office operates under; whether to have your own attorney review this is **your
 > decision and your responsibility**. If you do get it reviewed, set
 > `legal.reviewed_by_attorney` to true in your config to silence the setup reminder.
-> Sections marked **[CONFIRM]** are the ones most worth a second look — they are the
+> Sections marked **[CONFIRM]** are the ones most worth a second look, they are the
 > state-sensitive ones. The markers are stripped from the signed document either way.
 
 This Employment Agreement ("Agreement") is between **{{office_name}}** ("the Firm"), of
@@ -39,7 +39,7 @@ is subject to all lawful withholdings and deductions, including federal and stat
 
 You must accurately record all time you work. Falsifying time records is grounds for
 immediate termination. If you are classified as non-exempt, you will be paid overtime as
-required by law, and you must not perform work "off the clock" — if you work it, record
+required by law, and you must not perform work "off the clock", if you work it, record
 it, and the Firm will pay it.
 
 ## 4. Licensing and continuing education
@@ -86,8 +86,8 @@ level allows and under the supervision arrangement required by your state.
 
 Federal law and USPAP protect your independence, and the Firm expects you to use it.
 
-If anyone — a client, an AMC, a lender, a loan officer, a real estate agent, a borrower,
-a homeowner, or anyone at the Firm — pressures you to reach a particular value, to change
+If anyone, a client, an AMC, a lender, a loan officer, a real estate agent, a borrower,
+a homeowner, or anyone at the Firm, pressures you to reach a particular value, to change
 a conclusion you believe is correct, or to omit something you believe belongs in the
 report, you will:
 
@@ -142,8 +142,8 @@ equipment and do not share your account credentials.
 
 ## 10. Errors and omissions insurance **[CONFIRM]**
 
-Your coverage arrangement — whether you are covered under the Firm's errors and omissions
-policy, or you carry your own — is as stated in your offer. If you are required to carry
+Your coverage arrangement, whether you are covered under the Firm's errors and omissions
+policy, or you carry your own, is as stated in your offer. If you are required to carry
 your own, you will maintain it continuously and give the Firm a certificate of insurance
 on request.
 
@@ -152,7 +152,7 @@ on request.
 The Firm expects professional conduct with clients, homeowners, agents, and coworkers,
 including in people's homes.
 
-Harassment and discrimination are not tolerated — not by employees, not by clients, not by
+Harassment and discrimination are not tolerated, not by employees, not by clients, not by
 anyone the Firm does business with. This includes conduct based on any protected
 characteristic, and it includes sexual harassment. If you experience or witness it, report
 it to {{owner_name}}. Reports will be taken seriously, and the Firm will not retaliate

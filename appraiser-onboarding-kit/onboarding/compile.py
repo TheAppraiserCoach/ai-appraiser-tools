@@ -2,7 +2,7 @@
 
 Reads the module list from config (so an office adds/removes/reorders modules by editing
 office.json, not code), fills {{placeholders}}, and parses each module into lessons +
-quiz. The parser buffers hard-wrapped lines — bold spans and quiz questions that wrap
+quiz. The parser buffers hard-wrapped lines, bold spans and quiz questions that wrap
 onto a second line render correctly (this bug shipped once in an earlier life; the fix
 is kept).
 
@@ -98,7 +98,7 @@ def compile_module(path, cfg):
         body = parts[i + 1] if i + 1 < len(parts) else ""
         lessons.append({"title": head, "html": body_to_html(body.splitlines())})
 
-    # quiz — questions AND options may hard-wrap; join before use
+    # quiz, questions AND options may hard-wrap; join before use
     quiz = []
     for qblock in re.split(r'\*\*Q\d+\.\s*', quiz_src)[1:]:
         qlines, options, correct, in_opts = [], [], 0, False
@@ -146,7 +146,7 @@ def _compile_list(cfg, module_files):
 def compile_all(cfg=None):
     """Write the default course plus one per enabled hire type. Returns
     {hire_type_key_or_None: compiled}. Tracks that use the office-wide module list still
-    get their own file — one fewer conditional at read time, and it stays correct if the
+    get their own file, one fewer conditional at read time, and it stays correct if the
     office later gives that track its own modules."""
     cfg = cfg or cfgmod.load()
     os.makedirs(os.path.join(ROOT, "web"), exist_ok=True)
@@ -163,4 +163,4 @@ if __name__ == "__main__":
     for key, out in compile_all(cfg).items():
         print(f"\n--- {key or 'default (office-wide list)'} → {os.path.basename(course_path(key))}")
         for m in out["modules"]:
-            print(f"  {m['id']:30s} {len(m['lessons'])} lessons, {len(m['quiz'])} quiz Qs — {m['title']}")
+            print(f"  {m['id']:30s} {len(m['lessons'])} lessons, {len(m['quiz'])} quiz Qs, {m['title']}")
