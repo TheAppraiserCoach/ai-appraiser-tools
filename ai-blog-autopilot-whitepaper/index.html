@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Get AI to Write and Post Your Blogs Automatically | A Dustin OS White Paper</title>
+<meta name="description" content="A white paper for appraisers: have your AI read your blog, learn your voice, pick local search topics and save one draft a week, ready for you to publish.">
+<style>
+  :root { --ink:#1a1a1a; --muted:#6b6b6b; --line:#e2e2e2; --bg:#fafafa; --accent:#2c5aa0; --accent-bg:#f0f5ff; --brand:#5a3a2a; --brand-bg:#f5efe7; --good:#2e7d32; --warn:#c62828; --warn-bg:#fff3e0; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); margin: 0; line-height: 1.6; }
+  header { background: white; border-bottom: 1px solid var(--line); padding: 1.5rem 2rem; display: flex; align-items: center; gap: 1.25rem; }
+  header img.logo { width: 72px; height: 72px; flex-shrink: 0; border-radius: 6px; }
+  header .title-block { flex: 1; min-width: 0; }
+  header h1 { margin: 0; font-size: 1.5rem; font-weight: 600; }
+  header p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
+  header a.home-link { color: var(--accent); font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+  main { max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .doc-block { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 2rem 2.25rem; }
+  .meta-line { color: var(--muted); font-size: 0.9rem; margin: 0 0 1rem; }
+  h2 { color: var(--accent); font-size: 1.3rem; margin: 2rem 0 0.75rem; scroll-margin-top: 1rem; }
+  h3 { font-size: 1.05rem; margin: 1.25rem 0 0.5rem; }
+  p { margin: 0.75rem 0; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.4rem 0; }
+  code { background: #f1f1f1; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+  pre { background: #f6f6f6; border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1rem; font-size: 0.86rem; overflow-x: auto; white-space: pre-wrap; }
+  .toc { background: var(--accent-bg); border: 1px solid #cfe0f5; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0 1.5rem; }
+  .toc h3 { margin-top: 0; color: var(--accent); }
+  .toc ol { margin: 0; }
+  .toc a { color: var(--ink); text-decoration: none; }
+  .disclaimer { background: var(--warn-bg); border: 1px solid #f0cfa0; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+  .disclaimer h3 { margin-top: 0; color: #a15a00; }
+  .disclaimer ul { margin-bottom: 0; }
+  .note { background: var(--brand-bg); border-left: 3px solid var(--brand); border-radius: 4px; padding: 0.75rem 1rem; margin: 1rem 0; font-size: 0.95rem; }
+  table.t { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+  table.t th, table.t td { border: 1px solid var(--line); padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; }
+  table.t th { background: #f4f4f4; }
+  .steps { counter-reset: step; list-style: none; padding-left: 0; }
+  .steps li { counter-increment: step; position: relative; padding-left: 2.4rem; margin: 0.9rem 0; }
+  .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 1.7rem; height: 1.7rem; background: var(--accent); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.9rem; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 2rem 1rem; }
+  footer a { color: var(--muted); }
+  footer .cta-line a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  @media (max-width: 600px) { header { padding: 1rem; flex-wrap: wrap; } main { padding: 0.5rem 1rem; } .doc-block { padding: 1.25rem 1.25rem; } }
+  @media print { header a.home-link, footer, .dl { display: none; } body { background: white; } .doc-block { border: none; padding: 0; } main { max-width: none; padding: 0; } }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/e0/e3/d8e0e38c-0d3f-0a2a-7517-6c3d9f5ea49d/mza_12912748984205638973.jpg/600x600bb.jpg" alt="The Appraiser Coach">
+  <div class="title-block">
+    <h1>How to Get AI to Write and Post Your Blogs Automatically</h1>
+    <p>A white paper for appraisers: have your AI read your blog, learn your voice, pick local search topics and save one draft a week, ready for you to publish.</p>
+  </div>
+  <a class="home-link" href="../">← All tools</a>
+</header>
+
+<main>
+<div class="doc-block">
+<p class="meta-line">Published by The Appraiser Coach, December 2026. Written for appraisers who want an AI assistant to keep a local blog going every week. It works with WordPress, and it also works without it.</p>
+<p class="dl" style="margin: 0.5rem 0 1rem;"><a href="./How-to-Get-AI-to-Write-and-Post-Your-Blogs-Automatically.pdf" download style="display:inline-block;background:var(--accent);color:white;padding:0.5rem 1rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:0.95rem;">Download as PDF</a></p>
+
+<div class="disclaimer">
+<h3 id="read-this-first">Read this first</h3>
+<ul>
+<li><strong>This is a pattern, not a product.</strong> There is no app to download. It describes what one appraiser built with an AI assistant, in enough detail that yours can build the same.</li>
+<li><strong>The AI writes the posts and puts them on your site. You press the final button.</strong> The title says "automatically," and the writing and posting of drafts really is automatic. Publishing is not, on purpose. Nothing in this paper goes live without you clicking Publish. Keep it that way.</li>
+<li><strong>No promises about Google.</strong> A blog can help your site look like the local expert. It does not guarantee a ranking or a single phone call. Check your results after a couple of months (section 9).</li>
+<li><strong>Check every fact.</strong> An AI draft can be wrong. You are the licensed appraiser. Your name is on the site.</li>
+<li><strong>Keep client information out.</strong> Use general stories and never a client name, address or private deal.</li>
+<li><strong>Not legal or tax advice.</strong> No warranty and no tech support. If you build it, you own it.</li>
+</ul>
+</div>
+<div class="toc"><h3>Contents</h3><ol><li><a href="#why">What this is and why an appraiser would want it</a></li><li><a href="#shape">The whole thing in four boxes</a></li><li><a href="#voice">Step one: have the AI read everything you have already written</a></li><li><a href="#study">Step two: study blogs you admire, and borrow ideas, never words</a></li><li><a href="#topics">Step three: choose topics by local search, and say what you do not know</a></li><li><a href="#connect">Step four: connect it to your website</a></li><li><a href="#gate">Step five: give the AI rules it must pass before it saves anything</a></li><li><a href="#schedule">Step six: put it on a schedule, and give yourself a reminder</a></li><li><a href="#built">What went wrong, and what we learned</a></li><li><a href="#cost">What it costs</a></li><li><a href="#prompts">Prompts to copy</a></li><li><a href="#guardrails">Guardrails you should not skip</a></li></ol></div>
+
+<h2 id="why">1. What this is and why an appraiser would want it</h2>
+<p>Most appraisal websites have a blog that stopped growing years ago. Google likes sites that show real, local, recent knowledge. A homeowner searching "date of death appraisal Idaho" or "divorce appraisal Idaho Falls" will often hire the appraiser who clearly knows the answer.</p>
+<p>The goal here is not to win readers. Most people will never read the blog. The goal is to give Google one honest, local, expert page a week, written in your voice, with your towns in it.</p>
+<p>What this paper builds:</p>
+<ol>
+<li>A <strong>voice file</strong> so the AI writes like you, not like a robot.</li>
+<li>A <strong>topic list</strong> chosen for local search, not for what sounds clever.</li>
+<li>A <strong>draft maker</strong> that writes one short post a week and runs a quality check first.</li>
+<li>A <strong>gate</strong>: the post lands as a draft, you read it, and you decide.</li>
+</ol>
+<p>In the example in this paper, the whole setup took one working session with Claude Code, including fixing problems along the way.</p>
+<h2 id="shape">2. The whole thing in four boxes</h2>
+<table class="t">
+<thead>
+<tr>
+<th>Box</th>
+<th>What it is</th>
+<th>Who does it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Voice file</td>
+<td>A one-page description of how you write, built from your own posts</td>
+<td>AI builds it, you correct it</td>
+</tr>
+<tr>
+<td>2. Topic list</td>
+<td>A ranked list of posts to write, with notes on which ones need facts only you know</td>
+<td>AI proposes, you approve</td>
+</tr>
+<tr>
+<td>3. Draft maker</td>
+<td>Writes one post a week, checks it against your rules, saves it as a draft</td>
+<td>AI, on a schedule</td>
+</tr>
+<tr>
+<td>4. You</td>
+<td>Read the draft Friday, fix it, click Publish</td>
+<td>You, five minutes</td>
+</tr>
+</tbody>
+</table>
+<p>If you do not have WordPress, boxes 1, 2 and 4 still work. Only the "save it as a draft on my website" part changes (section 6).</p>
+<h2 id="voice">3. Step one: have the AI read everything you have already written</h2>
+<p>Ask your AI to read all of your existing blog posts and build a voice file. In our case that was 11 posts. It found things nobody had noticed:</p>
+<ul>
+<li>Three older posts still used the firm's <strong>old company name</strong>, which splits your name for Google.</li>
+<li>One post had a results table that had collapsed into a pile of lines.</li>
+<li>Most older posts were 600 to 2,400 words, far longer than the owner wanted to write now.</li>
+</ul>
+<p>The voice file records how you actually sound: your analogies, your humor, your local references, and what you never do. It also records your hard rules. Ours were: 300 words or fewer, punchy and real, no em dashes, always the current company name, always a draft.</p>
+<p><strong>Prompt to use:</strong></p>
+<pre><code>Read every blog post on my website [your address]. Build me a voice file: how I
+sound, the analogies and stories I use, the local places I mention, and what to
+leave behind from the older posts. Then list any problems you find in the old
+posts, such as an old company name or broken formatting. Do not change anything
+on the site yet.
+</code></pre>
+<p>Then fix the old posts. Ask for the specific change you want, such as the company name everywhere, and make the AI back up the originals first and confirm the change on the live page.</p>
+<h2 id="study">4. Step two: study blogs you admire, and borrow ideas, never words</h2>
+<p>Pick a few appraiser blogs in other cities that you like. We studied four. The AI looked at titles, length, headings, how often they post and what topics they cover.</p>
+<table class="t">
+<thead>
+<tr>
+<th>Blog</th>
+<th>What we took from it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A large California appraiser blog (1,590 posts)</td>
+<td>The plain question posts bring lasting traffic. The clever market-commentary titles do not.</td>
+</tr>
+<tr>
+<td>An Alabama appraiser blog</td>
+<td>Question titles with the city name, real headings, and posts written for agents as well as homeowners. The best model for local search.</td>
+</tr>
+<tr>
+<td>A North Carolina firm</td>
+<td>Posts tied to local county tax news, plus niche topics. It also posts short "we were at the local Realtor group" updates.</td>
+</tr>
+<tr>
+<td>An Ohio appraiser blog</td>
+<td>Mostly a warning. It posts off-topic filler that dilutes its expert status.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The rule: copy the idea, never the text.</strong> Another person's wording, rewritten, can be flagged as duplicate content and does nothing for your "local expert" signal. Use their topics and structure. Fill it with your stories, your towns and your numbers.</p>
+<p><strong>Honest finding:</strong> all four write about 1,100 to 1,500 words a post. A 300 word post is less likely to rank on its own. We kept 300 words because that is what the owner will actually keep up with, and we decided to check results after eight weeks and revisit.</p>
+<h2 id="topics">5. Step three: choose topics by local search, and say what you do not know</h2>
+<p>Do not ask "what is a fun topic?" Ask "what would someone about to hire an appraiser type into Google, and who is already answering it?"</p>
+<p>We ran a few searches for each candidate topic and looked at who ranked:</p>
+<ul>
+<li><strong>Crowded:</strong> "how much does a home appraisal cost in [town]". The first page was national cost sites. Worth writing later, but harder.</li>
+<li><strong>Open:</strong> estate and date of death appraisals, divorce appraisals, and appraisers in a smaller resort or rural area. The results were directory listings and generic national articles, with no local appraiser competing.</li>
+</ul>
+<p>Your AI has no keyword tool unless you give it one, so this is a judgment from live search results, not a measurement. Say so when you present it.</p>
+<p><strong>Mark topics that need your facts.</strong> Any topic that needs a fee, a local rule, a deadline or one of your own stories gets flagged "needs input" and the AI skips it until you supply the facts. Ours were pricing, water rights, property tax appeals and a new reporting standard.</p>
+<p><strong>Give the AI a story bank.</strong> List the real stories it may use (for example, a purchase that appraised below contract and what happened next). Tell it that anything else, a made-up client, statistic, law, deadline or price, is forbidden. This is the single most important protection against an AI inventing things under your name.</p>
+<h2 id="connect">6. Step four: connect it to your website</h2>
+<p>This is where people get stuck, so here are both paths.</p>
+<h3 id="if-you-have-wordpress">If you have WordPress</h3>
+<p>This is what we did. You need to be able to log in to your WordPress dashboard.</p>
+<ol class="steps">
+<li>Log in to your WordPress admin and click <strong>Users</strong>, then <strong>Profile</strong>.</li>
+<li>Scroll to the bottom to a box called <strong>Application Passwords</strong>.</li>
+<li>Type a name such as "AI blog drafts" and click <strong>Add New Application Password</strong>.</li>
+<li>WordPress shows a password <strong>one time</strong>. Copy it.</li>
+<li>Give your AI three things: your site address, your WordPress username, and that password. Ask it to save them in a private file on your own computer that only you can read.</li>
+<li>Ask it to test the connection by only <strong>reading</strong> your recent posts. Do not let it change anything yet.</li>
+</ol>
+<p><strong>Notes from our setup:</strong></p>
+<ul>
+<li><strong>Password in a chat.</strong> We pasted the password into the chat, which sends it to the AI company like any message. If that bothers you, ask your AI to show you how to put it in a private file yourself.</li>
+<li><strong>Use less access if you can.</strong> We used the owner's administrator login because it was already available. That is more access than a drafting tool needs. Next time, we would create a separate WordPress user with the <strong>Contributor</strong> role. A Contributor can write drafts but cannot publish. Ask your AI to test that this works on your site.</li>
+<li><strong>To cut it off at any time:</strong> Users, Profile, Application Passwords, then <strong>Revoke</strong>.</li>
+<li><strong>If your site uses a security plugin or a login code,</strong> application passwords may be switched off. Ours worked even though the dashboard login needs a code from a phone app, which is exactly why we used one. If yours is off, ask your web person to enable it.</li>
+<li><strong>If you see a 403 error,</strong> a firewall is probably rejecting the AI's connection. Ask your web person or host to allow it.</li>
+</ul>
+<h3 id="if-you-do-not-have-wordpress-or-are-not-sure">If you do not have WordPress, or are not sure</h3>
+<p>You still get the value. The only difference is who puts the draft on the site.</p>
+<ul>
+<li><strong>Easiest:</strong> the AI writes the finished post, with the headline, the search description and the focus phrase, in a document or an email to yourself. You copy it into your site's blog editor and publish.</li>
+<li><strong>Next step up:</strong> many website builders let outside tools create blog drafts, but the details differ and change over time. Ask your AI to check your platform's current documentation and tell you whether it can create blog drafts and how to connect.</li>
+<li><strong>If you have a web person:</strong> ask them to set up a limited login that can only create drafts, and to confirm that application or API access is allowed on your site.</li>
+</ul>
+<p><strong>Prompt to use if you get stuck:</strong></p>
+<pre><code>I want you to save blog posts as DRAFTS on my website. My website runs on
+[WordPress / Wix / Squarespace / GoDaddy / I am not sure]. Check the current
+instructions for that platform, tell me whether this is possible, and walk me
+through connecting one step at a time. Tell me exactly what to click. Test by
+reading only before you create anything. Never publish.
+</code></pre>
+<h2 id="gate">7. Step five: give the AI rules it must pass before it saves anything</h2>
+<p>A draft maker should check its own work and save nothing if the draft is bad. Ours checks:</p>
+<ul>
+<li>150 to 300 words.</li>
+<li>No dashes used as punctuation, and the current company name only.</li>
+<li>At least two headings and at least two real towns from your service area.</li>
+<li>The focus phrase appears in the first 100 words.</li>
+<li>A title of 60 characters or fewer, and a search description of about 150 characters that names your company.</li>
+<li>No dollar figure that is not on your approved list.</li>
+<li>No wording like "studies show" or "guaranteed."</li>
+<li>A link to your contact page at the end.</li>
+</ul>
+<p>If a draft fails, it gets one more attempt. If it fails again, the job saves nothing and tells you so. A missed week is better than a bad post.</p>
+<h2 id="schedule">8. Step six: put it on a schedule, and give yourself a reminder</h2>
+<p>Pick the level that matches how much you want to set up.</p>
+<table class="t">
+<thead>
+<tr>
+<th>Level</th>
+<th>How it works</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Manual</td>
+<td>Every Friday you type "write this week's blog post."</td>
+<td>Almost none</td>
+</tr>
+<tr>
+<td>Scheduled task</td>
+<td>Ask your AI to run the job weekly using a scheduling feature in your AI tool</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Timer on your computer</td>
+<td>The AI sets up a weekly timer on a computer that stays on (ours runs Fridays at 6 AM)</td>
+<td>Medium, and the computer must be on</td>
+</tr>
+</tbody>
+</table>
+<p>Ours then sends a text-style reminder at 8 AM Friday with a link to the draft, because a draft nobody opens does nothing. Use whatever reminder you already look at: a phone reminder, a calendar event or a message.</p>
+<p><strong>One post a week.</strong> If you already published this week, the next draft waits until next Friday. Tell the AI the rule so it does not pile up extra drafts.</p>
+<h2 id="built">9. What went wrong, and what we learned</h2>
+<p>Being honest about the bumps is the useful part.</p>
+<ol>
+<li><strong>The AI wrote a second draft the same week</strong> you already published. Fix: one post a week, stated as a rule.</li>
+<li><strong>The site's firewall blocked the script</strong> with a 403 error. Ask your web person to allow it.</li>
+<li><strong>The quality check was too strict at first.</strong> It flagged the dash in a bullet point and wanted the focus phrase word for word. Test your checks against a real draft.</li>
+<li><strong>The AI claimed "decades" of experience</strong> when the owner has about two, and it took a shot at real estate agents, who send him work. Both are now written rules: never claim more experience than the facts, and never knock agents, lenders or other appraisers.</li>
+<li><strong>A privacy filter blocked the email notice.</strong> We switched to a text-style reminder. Expect to adapt.</li>
+<li><strong>Old content needed cleanup first.</strong> The best draft maker cannot fix a website whose name is wrong in four places.</li>
+</ol>
+<p><strong>What we do not know yet:</strong> how much traffic this brings. It was built in one day, so there are no results to report. Set up Google Search Console (it is free) and look after about eight weeks. If posts are getting almost no impressions, try longer posts or fewer, deeper ones.</p>
+<h2 id="cost">10. What it costs</h2>
+<ul>
+<li><strong>An AI plan</strong> that includes the coding assistant you use. We used the owner's existing subscription, so there was no extra per-use charge.</li>
+<li><strong>WordPress</strong> was already in place. No new software was bought.</li>
+<li><strong>Your time:</strong> one working session to build, then about five minutes a week to read and publish.</li>
+</ul>
+<h2 id="prompts">11. Prompts to copy</h2>
+<p><strong>Build the voice file</strong></p>
+<pre><code>Read all the posts on my blog and build my voice file. Include my hard rules:
+[your word limit, dashes, company name, always a draft].
+</code></pre>
+<p><strong>Find topics</strong></p>
+<pre><code>Look at what ranks in Google for these topics in my area: [topics, towns].
+Rank the topics by how likely a searcher is to hire an appraiser and how weak
+the local competition is. Say plainly what you could not measure.
+</code></pre>
+<p><strong>Study other blogs</strong></p>
+<pre><code>Study these blogs: [web addresses]. Report titles, length, headings, how often
+they post, and what topics work. Give me ideas and structure only. Never copy
+their wording. Then translate the best topics to my area.
+</code></pre>
+<p><strong>Write one draft</strong></p>
+<pre><code>Write one blog post in my voice file on this topic: [topic]. Use only the real
+stories in my story bank. Do not invent clients, statistics, laws, prices or
+deadlines. Save it as a draft, never publish, and show me the link.
+</code></pre>
+<p><strong>Fix a problem</strong></p>
+<pre><code>Something went wrong: [what you saw]. Explain it in plain English, tell me the
+likely cause, and tell me exactly what to click or change. Do not change
+anything on my site until I say go.
+</code></pre>
+<h2 id="guardrails">12. Guardrails you should not skip</h2>
+<ul>
+<li><strong>You publish, not the AI.</strong> Keep the draft gate.</li>
+<li><strong>Use the least access that works,</strong> and know how to revoke it.</li>
+<li><strong>Never let the AI invent</strong> a story, statistic, law, deadline or price.</li>
+<li><strong>Never copy</strong> another blogger's text.</li>
+<li><strong>Back up</strong> what you change before you change it.</li>
+<li><strong>Read every draft.</strong> Your license, your name.</li>
+<li><strong>Write to be useful.</strong> If a post would not help a real homeowner, do not publish it.</li>
+</ul>
+<div class="disclaimer">
+<h3 id="repeat-of-the-disclaimer">Repeat of the disclaimer</h3>
+<p>This is a pattern, not a product. It is not legal, tax or professional advice, and it comes with no warranty and no tech support. The AI drafts and you publish. Check every fact, protect client information, and make no promise to anyone about search rankings.</p>
+</div>
+</div>
+</main>
+<footer>
+  <p class="cta-line">Published by <a href="https://www.theappraisercoach.com" target="_blank" rel="noopener">The Appraiser Coach</a>. For the step-by-step version with appraisal tools: the <a href="https://theappraisercoach.com/products/" target="_blank" rel="noopener">Appraiser AI Academy</a>.</p>
+  <p style="margin-top:0.5rem;font-size:0.8rem;">Educational reference. No source code, no installer, no warranty, no tech support. Site source on <a href="https://github.com/TheAppraiserCoach/ai-appraiser-tools" target="_blank" rel="noopener">GitHub</a>.</p>
+</footer>
+
+</body>
+</html>
