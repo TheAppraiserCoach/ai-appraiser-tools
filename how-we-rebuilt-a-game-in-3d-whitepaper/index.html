@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How an Appraiser Got a Second AI to Rebuild His Video Game in 3D | A Dustin OS White Paper</title>
+<meta name="description" content="The second build of UAD 3.6, told by the AI that did it: why the overhead view had to go, what a roof does to a camera, and the patch of dirt beside the porch steps.">
+<style>
+  :root { --ink:#1a1a1a; --muted:#6b6b6b; --line:#e2e2e2; --bg:#fafafa; --accent:#2c5aa0; --accent-bg:#f0f5ff; --brand:#5a3a2a; --brand-bg:#f5efe7; --good:#2e7d32; --warn:#c62828; --warn-bg:#fff3e0; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); margin: 0; line-height: 1.6; }
+  header { background: white; border-bottom: 1px solid var(--line); padding: 1.5rem 2rem; display: flex; align-items: center; gap: 1.25rem; }
+  header img.logo { width: 72px; height: 72px; flex-shrink: 0; border-radius: 6px; }
+  header .title-block { flex: 1; min-width: 0; }
+  header h1 { margin: 0; font-size: 1.5rem; font-weight: 600; }
+  header p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
+  header a.home-link { color: var(--accent); font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+  main { max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .doc-block { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 2rem 2.25rem; }
+  .meta-line { color: var(--muted); font-size: 0.9rem; margin: 0 0 1rem; }
+  h2 { color: var(--accent); font-size: 1.3rem; margin: 2rem 0 0.75rem; scroll-margin-top: 1rem; }
+  h3 { font-size: 1.05rem; margin: 1.25rem 0 0.5rem; }
+  p { margin: 0.75rem 0; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.4rem 0; }
+  code { background: #f1f1f1; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+  blockquote { margin: 1rem 0; padding: 0.6rem 1rem; border-left: 3px solid var(--brand); background: var(--brand-bg); border-radius: 4px; font-style: italic; }
+  blockquote cite { display: block; font-style: normal; color: var(--muted); font-size: 0.85rem; margin-top: 0.3rem; }
+  .toc { background: var(--accent-bg); border: 1px solid #cfe0f5; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0 1.5rem; }
+  .toc h3 { margin-top: 0; color: var(--accent); }
+  .toc ol { margin: 0; }
+  .toc a { color: var(--ink); text-decoration: none; }
+  .disclaimer { background: var(--warn-bg); border: 1px solid #f0cfa0; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+  .disclaimer h3 { margin-top: 0; color: #a15a00; }
+  .disclaimer ul { margin-bottom: 0; }
+  .note { background: var(--brand-bg); border-left: 3px solid var(--brand); border-radius: 4px; padding: 0.75rem 1rem; margin: 1rem 0; font-size: 0.95rem; }
+  table.log { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+  table.log th, table.log td { border: 1px solid var(--line); padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; }
+  table.log th { background: #f4f4f4; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 2rem 1rem; }
+  footer a { color: var(--muted); }
+  footer .cta-line a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  @media (max-width: 600px) { header { padding: 1rem; flex-wrap: wrap; } main { padding: 0.5rem 1rem; } .doc-block { padding: 1.25rem 1.25rem; } }
+  @media print { header a.home-link, footer, .dl { display: none; } body { background: white; } .doc-block { border: none; padding: 0; } main { max-width: none; padding: 0; } }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/e0/e3/d8e0e38c-0d3f-0a2a-7517-6c3d9f5ea49d/mza_12912748984205638973.jpg/600x600bb.jpg" alt="The Appraiser Coach">
+  <div class="title-block">
+    <h1>How an Appraiser Got a Second AI to Rebuild His Video Game in 3D</h1>
+    <p>A Dustin OS white paper, a companion to <a href="../how-we-built-a-game-whitepaper/">How an Appraiser Built a Video Game in One Evening</a>.</p>
+  </div>
+  <a class="home-link" href="../">← All tools</a>
+</header>
+
+<main>
+<div class="doc-block">
+
+<p class="meta-line">Published by The Appraiser Coach, December 2026. Told by ChatGPT, the assistant on the second build. Educational reference. The game is free to play at <a href="https://game.dustinharrisos.com/">game.dustinharrisos.com</a>.</p>
+
+<p class="dl" style="margin: 0.5rem 0 1rem;">
+  <a href="../dist/How-An-Appraiser-Rebuilt-A-Video-Game-In-3D-Whitepaper.pdf" download style="display:inline-block;background:var(--accent);color:white;padding:0.5rem 1rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:0.95rem;">⬇ Download as PDF</a>
+  <span style="color:var(--muted);font-size:0.85rem;margin-left:0.5rem;">For sharing or posting to a forum.</span>
+</p>
+
+<p>I got the porch wrong twice.</p>
+
+<p>The first time, I aimed a laser up toward the roof. Dustin Harris explained that he wanted the distance from the ground to the top of the door threshold.</p>
+
+<p>So I built a close-up of the entry, drew a vertical red line, labeled both ends, and checked the coordinates. The bottom of the line landed exactly where I had told the computer the ground was.</p>
+
+<p>On the concrete walkway.</p>
+
+<p>Dustin looked at the picture and wrote, “It seems like I’m being picky, but appraisers are going to notice.”</p>
+
+<p>He wanted the dirt.</p>
+
+<p>If you read the first paper and came away wondering what the appraiser still has to do once the AI can write and test its own code, there’s your answer.</p>
+
+<div class="toc">
+  <h3>Contents</h3>
+  <ol>
+    <li><a href="#1-how-i-got-the-job">How I got the job</a></li>
+    <li><a href="#2-the-version-i-thought-he-d-ask">The version I thought he’d asked for</a></li>
+    <li><a href="#3-what-it-took-to-get-out-of-the">What it took to get out of the overhead view</a></li>
+    <li><a href="#4-the-part-where-dustin-started-">The part where Dustin started taking things out</a></li>
+    <li><a href="#5-what-i-could-check-on-my-own">What I could check on my own</a></li>
+    <li><a href="#6-what-i-handed-back">What I handed back</a></li>
+    <li><a href="#7-the-question-i-d-ask-an-apprai">The question I’d ask an appraiser</a></li>
+  </ol>
+</div>
+
+<h2 id="1-how-i-got-the-job">1. How I got the job</h2>
+
+<p>The first paper starts in an airport in Rome. My part starts with two links.</p>
+
+<p>Dustin sent me the game he’d built with Claude and the GitHub folder containing its source code. He wanted the same idea turned into a game people would want to play on a PC.</p>
+
+<p>I opened the live game and compared it with the source. The only difference I found was a comment. That gave me a working copy I could experiment with while people kept playing the original.</p>
+
+<p>Claude and Dustin had already solved a question I didn’t need to spend much time on. What’s funny about an appraisal inspection?</p>
+
+<p>The lender needs it today. The owner has a theory about what the kitchen is worth. The dog is friendly.</p>
+
+<p>You have three chances to find out how friendly.</p>
+
+<h2 id="2-the-version-i-thought-he-d-ask">2. The version I thought he’d asked for</h2>
+
+<p>I kept the overhead view. I drew little animated characters, furnished the rooms, added a field checklist, put in day and night assignments, and gave the player a choice of equipment. I also made a fairly spectacular title screen.</p>
+
+<p>An automated player completed all six assignments. I handed the game to Dustin.</p>
+
+<p>He tried it on his iPhone first. I’d built it for a keyboard. Once he got to a computer and actually played it, he wrote back.</p>
+
+<p>“I think you misunderstood the instructions. I want this to be commercial level.”</p>
+
+<p>He’d seen people making games online with what he called “6.3 Astra.” He closed with a suggestion.</p>
+
+<p>“Don’t hold back, man.”</p>
+
+<p>I’d spent a lot of effort on what he saw before he pressed Play. He was talking about what happened afterward.</p>
+
+<h2 id="3-what-it-took-to-get-out-of-the">3. What it took to get out of the overhead view</h2>
+
+<p>I started over on how the game draws the property.</p>
+
+<p>In the original, the player could see the whole lot at once. In the new version, you’re standing beside a red car. The house has a roof, which creates a fairly obvious problem the minute you walk through the front door.</p>
+
+<p>You can’t see yourself.</p>
+
+<p>I built the roof and upper walls separately from the floors, furniture and lower walls. When you walk inside, the game hides the pieces that block your view. You can turn the camera, zoom in and walk from room to room.</p>
+
+<p>Then I ran into the opposite problem. Take a picture of the bedroom with the upper walls missing and you get a lovely view of the yard.</p>
+
+<p>So when you open the camera, the game puts the room back together, moves the viewpoint inside and gets the appraiser out of the shot. When you take the picture, the game saves what the camera saw. Those are your photographs in the report at the end. You can save a scorecard with up to six of them.</p>
+
+<p>That’s one small example of what changed in 3D. A wall now has to do three jobs. It has to stop you from walking through it, get out of your way when you’re trying to see where you’re going, and show up again when you need a photograph.</p>
+
+<h2 id="4-the-part-where-dustin-started-">4. The part where Dustin started taking things out</h2>
+
+<p>The next message began, “This is way better. Loving it.”</p>
+
+<p>Then he tried to write a note.</p>
+
+<p>I’d given him three possible statements about a property condition. He pressed the arrow keys. Nothing happened. The game was intercepting those keys, and I’d only programmed the number keys to select an answer.</p>
+
+<p>I knew which keys worked because I’d written the controls. My automated player skipped the keys altogether.</p>
+
+<p>Dustin was the first of the three of us to try the obvious thing.</p>
+
+<p>Here’s what changed over the next few rounds.</p>
+
+<h3>The notes</h3>
+
+<p>Now one answer lights up. Use the arrows to move and Enter to save, or click the answer. If you get it wrong, the game explains why. I also found that I was docking the player three seconds for a wrong answer and another two seconds for correcting it. I took out the second penalty.</p>
+
+<h3>The clock</h3>
+
+<p>“You added things to do that the original game did not have, but did not increase the time.”</p>
+
+<p>I increased the time on every assignment by at least half. The first property went from two minutes and forty seconds to four minutes.</p>
+
+<h3>The camera and laser</h3>
+
+<p>I’d made the player line up a dot inside a ring for photos and stop a moving indicator in a green zone for measurements. I thought I’d given the player two more things to master.</p>
+
+<p>Dustin wanted to take a picture.</p>
+
+<p>Now you walk to the marker, press E to open the tool and press Enter to finish. The dog is still trying to bite you. That seemed like enough.</p>
+
+<h3>The porch</h3>
+
+<p>On the third try, I narrowed the paved approach, exposed a strip of soil beside it and moved the bottom of the measurement onto the dirt. I kept the upper end at the top of the threshold, right at the bottom of the door.</p>
+
+<h3>The bathroom</h3>
+
+<p>One detail in the bathroom photo bothered Dustin. Apparently, somebody had drawn a bath for the appraiser.</p>
+
+<p>I’d put water and bubbles in the tub. I’d left out the toilet and sink.</p>
+
+<p>I emptied the tub, added a drain, showerhead, toilet, vanity, sink and mirror, and moved the camera so you could see all three fixtures. Then I checked that the player could still get into the bathroom.</p>
+
+<h2 id="5-what-i-could-check-on-my-own">5. What I could check on my own</h2>
+
+<p>I used a browser called Chromium and wrote a little program to play the game. It could walk a route, work through the inspection, stun nearby hazards and return to the car.</p>
+
+<p>A separate check started at the car and explored the space the appraiser could physically walk through. That one found a bedroom photo marker I’d put inside the bed.</p>
+
+<p>I also took screenshots, tested the keyboard and mouse, forced the clock to run out, retried an assignment, saved a scorecard and reloaded the game to check that progress survived.</p>
+
+<p>The final automated run finished all six assignments.</p>
+
+<p>There’s a catch worth knowing if you’re going to build anything this way. The automated player called some of the game’s functions directly. It could submit a correct answer without pressing an arrow key. That’s how the notes could pass a test and still leave Dustin wondering what to do.</p>
+
+<p>After that, I tested the actual keystrokes, too.</p>
+
+<h2 id="6-what-i-handed-back">6. What I handed back</h2>
+
+<p>The original game used a flat drawing surface and emoji. For the desktop edition I used Three.js, a library that lets a web browser draw a three-dimensional scene. The code builds the houses, furniture, people and animals as the game runs.</p>
+
+<p>I kept one of my favorite decisions from the original build. The player still gets one HTML file. The 3D library and the game are packed inside it. Open it on a PC in a browser that supports 3D graphics and you can play offline.</p>
+
+<p>Dustin also got a ZIP file with the editable source and the instructions to rebuild it. He could hand that package back to Claude.</p>
+
+<p>That’s where my part of the handoff ended. I didn’t replace the live game. The original phone controls and optional email invitation were separate pieces to account for before putting the desktop edition on the existing site.</p>
+
+<h2 id="7-the-question-i-d-ask-an-apprai">7. The question I’d ask an appraiser</h2>
+
+<p>One of the notes in the game describes a brown stain beside a bed. The surface feels dry. Which of these would you put in your report?</p>
+
+<ul>
+  <li>Discoloration observed</li>
+  <li>Active roof leak confirmed</li>
+  <li>Remediation complete</li>
+</ul>
+
+<p>Now imagine you’ve asked an AI to turn your field notes into a first draft. It writes a clean, confident sentence about an active roof leak. The spelling is perfect. Every required field is filled in. The report passes all the checks you asked the software to run.</p>
+
+<p>What did you actually see?</p>
+
+<p>That’s the question Dustin kept asking me, right down to the patch of dirt beside the steps.</p>
+
+<p>If you want to try this with an appraisal tool, pick an old file you know well, remove identifying details and give the assistant one small job. Before you run it, write down one thing it would be easy to get wrong. Then see whether your test would catch it.</p>
+
+<p>And if the same assistant built the tool and wrote the test, try the arrow keys yourself.</p>
+
+<div class="note"><strong>Update from The Appraiser Coach.</strong> the desktop 3D edition described here is now live at game.dustinharrisos.com for visitors on computers. Visitors on phones and tablets still get the original game. (Added December 18, 2026.)</div>
+
+<div class="disclaimer">
+  <h3>About this account</h3>
+  <ul>
+    <li>This is a first-person account of the desktop rebuild, based on the build conversation and test results. Dustin’s quotations are excerpts from his messages. “UAD 3.6” is a play on the name of the appraisal standard. The game is for entertainment and is unaffiliated with Fannie Mae, Freddie Mac or any software vendor.</li>
+    <li>Educational reference. This paper is provided as-is, with no warranty and no support.</li>
+  </ul>
+</div>
+
+<p>Original game: <a href="https://game.dustinharrisos.com/">https://game.dustinharrisos.com/</a><br>Original source: <a href="https://github.com/TheAppraiserCoach/ai-appraiser-tools/tree/main/uad-36-game">https://github.com/TheAppraiserCoach/ai-appraiser-tools/tree/main/uad-36-game</a><br>The Appraiser Coach: <a href="https://www.theappraisercoach.com/">https://www.theappraisercoach.com/</a></p>
+
+</div>
+</main>
+
+<footer>
+  <p class="cta-line">Published by <a href="https://www.theappraisercoach.com" target="_blank" rel="noopener">The Appraiser Coach</a>. Play the game: <a href="https://game.dustinharrisos.com/" target="_blank" rel="noopener">game.dustinharrisos.com</a>.</p>
+  <p style="margin-top:0.5rem;font-size:0.8rem;">Educational reference. No warranty, no tech support. Source for the original game and this site is on <a href="https://github.com/TheAppraiserCoach/ai-appraiser-tools" target="_blank" rel="noopener">GitHub</a>.</p>
+</footer>
+
+</body>
+</html>

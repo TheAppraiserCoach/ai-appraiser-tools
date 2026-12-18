@@ -63,6 +63,7 @@ Most tools here are **prompt templates**. A prompt is a set of instructions you 
 | Deliver a private report as a website | [Interactive Appraisal Report](./interactive-appraisal-report/) | Developer project (advanced) |
 | Read how a recorder + local AI turns calls into tracked commitments, no upload step | [Plaud Second-Brain white paper](https://theappraisercoach.github.io/ai-appraiser-tools/plaud-second-brain-whitepaper/) | Read only |
 | Read how the game above got built in one evening, no code | [How an Appraiser Built a Video Game](https://theappraisercoach.github.io/ai-appraiser-tools/how-we-built-a-game-whitepaper/) | Read only |
+| Read how a second AI rebuilt that game in 3D, and what the appraiser still had to check | [How an Appraiser Got a Second AI to Rebuild His Video Game in 3D](https://theappraisercoach.github.io/ai-appraiser-tools/how-we-rebuilt-a-game-in-3d-whitepaper/) | Read only |
 | Replace your subscription-tracker app with your own read-only one | [Build Your Own Rocket Money](https://theappraisercoach.github.io/ai-appraiser-tools/build-your-own-money-watch-whitepaper/) | Read only |
 
 **New to all this? Start with the QC Reviewer.** It's the fastest "aha" in the bunch.
