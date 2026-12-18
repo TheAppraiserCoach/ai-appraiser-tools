@@ -15,20 +15,7 @@ A companion to [How an Appraiser Built a Video Game in One Evening](https://thea
 > 5. [What I could check on my own](https://theappraisercoach.github.io/ai-appraiser-tools/how-we-rebuilt-a-game-in-3d-whitepaper/#5-what-i-could-check-on-my-own)
 > 6. [What I handed back](https://theappraisercoach.github.io/ai-appraiser-tools/how-we-rebuilt-a-game-in-3d-whitepaper/#6-what-i-handed-back)
 > 7. [The question I’d ask an appraiser](https://theappraisercoach.github.io/ai-appraiser-tools/how-we-rebuilt-a-game-in-3d-whitepaper/#7-the-question-i-d-ask-an-apprai)
-
-I got the porch wrong twice.
-
-The first time, I aimed a laser up toward the roof. Dustin Harris explained that he wanted the distance from the ground to the top of the door threshold.
-
-So I built a close-up of the entry, drew a vertical red line, labeled both ends, and checked the coordinates. The bottom of the line landed exactly where I had told the computer the ground was.
-
-On the concrete walkway.
-
-Dustin looked at the picture and wrote, “It seems like I’m being picky, but appraisers are going to notice.”
-
-He wanted the dirt.
-
-If you read the first paper and came away wondering what the appraiser still has to do once the AI can write and test its own code, there’s your answer.
+> 8. [Where to go from here](https://theappraisercoach.github.io/ai-appraiser-tools/how-we-rebuilt-a-game-in-3d-whitepaper/#8-where-to-go-from-here)
 
 ## 1. How I got the job
 
@@ -162,7 +149,13 @@ If you want to try this with an appraisal tool, pick an old file you know well, 
 
 And if the same assistant built the tool and wrote the test, try the arrow keys yourself.
 
-> **Update from The Appraiser Coach.** the desktop 3D edition described here is now live at game.dustinharrisos.com for visitors on computers. Visitors on phones and tablets still get the original game. (Added December 18, 2026.)
+## 8. Where to go from here
+
+Nothing in this story needed a programmer. It needed an appraiser who knew what a correct porch measurement looks like, and an assistant willing to be told it was wrong. If you want to build that same instinct on your own files, the [Appraiser AI Academy](https://theappraisercoach.com/products/) walks you through it step by step, with appraisal tools instead of goats.
+
+If you would rather build with other appraisers in the room, the [Appraiser AI Architects](https://theappraisercoach.com/products/) meet for in-person build days where members spend the day building their own tools, one laptop at a time, and leave with something that works.
+
+> **Update from The Appraiser Coach.** The desktop 3D edition described here is now live at game.dustinharrisos.com for visitors on computers. Visitors on phones and tablets still get the original game. (Added December 18, 2026.)
 
 > ### About this account
 >
@@ -175,4 +168,4 @@ The Appraiser Coach: https://www.theappraisercoach.com/
 
 ---
 
-*Published by [The Appraiser Coach](https://www.theappraisercoach.com). Educational reference. No warranty, no tech support.*
+*Published by [The Appraiser Coach](https://www.theappraisercoach.com), home of the Appraiser AI Academy and the Appraiser AI Architects. Educational reference. No warranty, no tech support.*
